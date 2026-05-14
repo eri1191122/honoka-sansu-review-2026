@@ -1,0 +1,2782 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小学算数 完全復習プリント｜中学数学への橋渡し 2026-05</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Hiragino Kaku Gothic ProN','Meiryo',sans-serif;background:#f7f8f5;color:#263238;font-size:15px;line-height:1.75}
+.wrap{max-width:900px;margin:0 auto;padding:16px}
+
+/* ヘッダー */
+.pg-hd{background:#e8edf7;color:#25324a;padding:28px 24px;border:1px solid #c8d4e6;border-radius:10px;margin-bottom:20px}
+.pg-hd h1{font-size:22px;font-weight:900;margin-bottom:6px}
+.pg-hd p{font-size:13px;color:#4c5b70}
+.pg-badge{display:inline-block;background:#dbe7f3;color:#31415f;font-size:11px;font-weight:800;padding:3px 10px;border:1px solid #c3d4e7;border-radius:18px;margin-right:6px}
+
+/* 目次 */
+.toc{background:#fffdf8;border:1px solid #cbd8e6;border-radius:8px;padding:16px 20px;margin-bottom:20px}
+.toc h2{font-size:14px;color:#31415f;font-weight:800;margin-bottom:10px}
+.toc ol{padding-left:20px}
+.toc li{font-size:13px;line-height:2}
+.toc a{color:#3f6f9f;text-decoration:none}
+.toc a:hover{text-decoration:underline}
+.toc .weak{color:#9b514d;font-weight:800}
+
+/* セクション */
+.sec{background:#fff;border:1px solid #e2e7df;border-radius:8px;margin-bottom:24px;overflow:hidden;box-shadow:0 2px 8px rgba(67,83,72,.06)}
+.sec-hd{padding:16px 20px;display:flex;align-items:center;gap:10px}
+.sec-hd h2{font-size:18px;font-weight:900;color:#2f3b4a}
+.sec-hd .badge-grade{background:rgba(255,255,255,.55);font-size:11px;font-weight:800;padding:2px 8px;border-radius:10px;color:#405060;border:1px solid rgba(80,96,112,.12)}
+.sec-hd .badge-weak{background:#f7d6d2;font-size:11px;font-weight:800;padding:2px 8px;border-radius:10px;color:#7c3d38;border:1px solid #e6bbb7}
+.sec-body{padding:16px 20px}
+
+/* 色テーマ */
+.th-red .sec-hd{background:#f7e6e4;border-left:6px solid #d8a09a}
+.th-org .sec-hd{background:#f6eadb;border-left:6px solid #d8b27c}
+.th-blue .sec-hd{background:#e6eef8;border-left:6px solid #9fb8d9}
+.th-grn .sec-hd{background:#e7f1e8;border-left:6px solid #9abf9d}
+.th-prp .sec-hd{background:#eee8f6;border-left:6px solid #b8a4d6}
+.th-teal .sec-hd{background:#e4f1ef;border-left:6px solid #91bdb7}
+
+/* ボックス類 */
+.bx{border-radius:8px;padding:12px 16px;margin:10px 0}
+.bx-warn{background:#fff7e8;border-left:4px solid #d9b46d}
+.bx-warn::before{content:"⚠️ よくある間違い";display:block;font-size:12px;font-weight:800;color:#8a5a19;margin-bottom:4px}
+.bx-rule{background:#eef5fb;border-left:4px solid #9db7d5}
+.bx-rule::before{content:"📐 ルール";display:block;font-size:12px;font-weight:800;color:#31587a;margin-bottom:4px}
+.bx-link{background:#f3edf8;border-left:4px solid #b7a3d6}
+.bx-link::before{content:"🔗 中学数学へのつながり";display:block;font-size:12px;font-weight:800;color:#5f4b7a;margin-bottom:4px}
+.bx-def{background:#edf7ef;border-left:4px solid #9bbf9f}
+.bx-def::before{content:"📖 用語の定義";display:block;font-size:12px;font-weight:800;color:#3c6f47;margin-bottom:4px}
+.bx-intro{background:#edf2f7;border-left:4px solid #9db0c6;padding:12px 16px;margin:10px 0;border-radius:6px}
+
+/* 問題 */
+.prob-set{margin:14px 0}
+.prob-label{display:inline-flex;align-items:center;gap:6px;margin-bottom:6px}
+.plv{font-size:11px;font-weight:800;padding:2px 8px;border-radius:10px}
+.plv-1{background:#edf7ef;color:#35643e;border:1px solid #b7d5bb}
+.plv-2{background:#fff7e8;color:#8a5a19;border:1px solid #e6c98d}
+.plv-3{background:#f7e9ee;color:#8f4e61;border:1px solid #ddb6c2}
+.prob-q{background:#fffefb;border:1px solid #e3e2d9;border-radius:8px;padding:12px 16px;font-size:14px}
+.prob-q strong{color:#31415f}
+
+/* 答えボタン */
+.ans-btn{margin-top:8px;background:#657789;color:#fff;border:none;border-radius:6px;padding:6px 16px;font-size:12px;font-weight:700;cursor:pointer}
+.ans-btn:hover{background:#536577}
+.ans-box{display:none;background:#f1f8f1;border:1px solid #bbd7bd;border-radius:8px;padding:12px 16px;margin-top:6px;font-size:13px}
+.ans-box .ans-main{font-size:16px;font-weight:900;color:#315f3e;margin-bottom:6px}
+.ans-box .ans-why{font-size:12px;color:#405060;margin-top:4px}
+.ans-box .step{margin:4px 0;font-size:13px}
+.ans-box .step span{display:inline-block;background:#fff;border:1px solid #c9decf;border-radius:4px;padding:1px 8px;margin-right:4px;font-weight:700;color:#3f6f4a;font-size:11px}
+
+/* 区切り */
+.unit-div{border-top:1px dashed #e0e0e0;margin:16px 0}
+
+/* 確認テスト */
+.check-hd{background:#e9eff5;color:#304052;padding:8px 14px;border-radius:6px 6px 0 0;font-size:13px;font-weight:800}
+.check-body{background:#f4f7f9;border-radius:0 0 6px 6px;padding:12px 16px}
+
+/* テーブル */
+table.ex{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+table.ex th{background:#e9eff5;color:#304052;padding:7px 10px;text-align:center}
+table.ex td{padding:7px 10px;border-bottom:1px solid #e0e0e0;vertical-align:middle}
+table.ex tr:last-child td{border-bottom:none}
+
+/* 数式強調 */
+.math{font-family:'Courier New',monospace;background:#f2f4f5;padding:1px 4px;border-radius:3px;font-size:14px}
+.red{color:#9b514d;font-weight:800}
+.blue{color:#3f6f9f;font-weight:800}
+.grn{color:#3f7a4a;font-weight:800}
+
+/* カラムレイアウト */
+.col2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}
+@media(max-width:600px){.col2{grid-template-columns:1fr}}
+
+/* 単元バナー */
+.unit-banner{display:flex;align-items:center;gap:12px;background:#2f3b4a;color:#fff;padding:12px 20px;border-radius:8px 8px 0 0;margin-bottom:0;margin-top:28px}
+.unit-banner .unit-num{font-size:13px;font-weight:900;background:rgba(255,255,255,.18);padding:3px 10px;border-radius:12px;letter-spacing:.06em}
+.unit-banner .unit-name{font-size:16px;font-weight:900;letter-spacing:.04em}
+.unit-banner .unit-time{font-size:11px;font-weight:700;background:rgba(255,255,255,.15);padding:2px 8px;border-radius:10px;margin-left:auto;white-space:nowrap}
+.unit-banner + .sec{border-radius:0 0 8px 8px;margin-top:0}
+
+/* 自己評価欄 */
+.self-check{background:#fdfbf5;border:1px solid #e0d8c0;border-radius:6px;padding:8px 14px;margin:12px 0;font-size:12px;color:#4a3f2a}
+.self-check::before{content:"✏️ 自己評価";display:block;font-size:11px;font-weight:800;color:#7a6035;margin-bottom:4px}
+.self-check label{margin-right:16px;cursor:pointer}
+.self-check input[type=radio]{margin-right:4px}
+
+/* 動機付けボックス */
+.bx-motiv{background:#fef9ec;border-left:4px solid #e8c04a;border-radius:6px;padding:10px 14px;margin:10px 0;font-size:13px}
+.bx-motiv::before{content:"🎯 なぜ今これをやるか";display:block;font-size:12px;font-weight:800;color:#7a6019;margin-bottom:4px}
+
+/* 印刷設定 */
+@media print{
+  body{background:#fff;font-size:13px}
+  .wrap{padding:8px}
+  .pg-hd{padding:16px;margin-bottom:12px}
+  .ans-btn{display:none}
+  .ans-box{display:block!important;background:#f9faf9;border:1px solid #ccc}
+  .unit-banner{break-before:auto;break-inside:avoid;page-break-inside:avoid}
+  .sec{break-inside:avoid;page-break-inside:avoid;box-shadow:none;margin-bottom:16px}
+  .unit-banner + .sec{break-before:avoid;page-break-before:avoid}
+  .toc{break-inside:avoid;page-break-inside:avoid}
+  .prob-set{break-inside:avoid;page-break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<!-- ページヘッダー -->
+<div class="pg-hd">
+  <div><span class="pg-badge">小学算数 完全復習</span><span class="pg-badge">中学数学への橋渡し</span></div>
+  <h1>小学算数 完全復習プリント</h1>
+  <p>作成日: 2026-05-14　最終改訂: 2026-05-14　対象: 新中1生　全24単元・小問111問</p>
+  <p style="margin-top:6px;font-size:12px;color:#607086">赤系ラベル = 今回テストで落とした・特に要注意単元</p>
+</div>
+
+<div class="bx bx-intro">
+  <strong>解法方針：</strong>問題の解き方は小学校算数で扱う「逆算・図・表・割合・比・単位換算」を中心にする。<br>
+  中学用語が出る場合は、先取りの解法として使うのではなく「あとで同じ考えに名前が付く」という接続メモとして読む。<br>
+  <strong>このプリントを解くときは、中学の公式や解き方を使わない。</strong>小学校算数の図・表・逆算・割合・比で考え切ることを重視する。
+</div>
+
+<div class="bx bx-link">
+  <strong>中学数学への橋渡しマップ</strong><br>
+  小学算数は、中学数学の前座ではなく「中学数学の骨組み」そのもの。<br>
+  分数・小数の計算が速い子は、負の数や文字を使う計算でも失速しにくい。割合・比を図で追える子は、中学の文章題で式の意味を見失いにくい。比例・反比例を表で判断できる子は、グラフに入ったときに「何を見ればよいか」が分かる。図形の面積・角度・対称を説明できる子は、図の中の根拠を探す力が強い。<br>
+  だからこのプリントは、答えを出す練習だけで終わらせない。「なぜその式になるか」「どこを基準にしたか」「検算で何を確かめたか」まで言える状態をゴールにする。
+  <br><br>
+  <strong>各単元→中学数学のつながり一覧</strong>
+  <table class="ex" style="margin-top:8px;font-size:12px">
+    <tr><th>小学単元（このプリント）</th><th>中学でそのまま使う場面</th></tr>
+    <tr><td>U1 演算順序</td><td>中1：正負の数の計算、文字式（ab+c÷d 型）</td></tr>
+    <tr><td>U2 概数・以上・未満</td><td>中1：数量の範囲を表す問題、近い値を扱う問題</td></tr>
+    <tr><td>U3 分数・小数の変換</td><td>中1：負の数を含む分数計算、数の大小比較</td></tr>
+    <tr><td>U4 割合「残りの」</td><td>中1：文章題で「全体・残り・部分」を整理する場面</td></tr>
+    <tr><td>U5 倍数・約数・公約数・公倍数</td><td>中1：通分・約分の高速化、整数の性質</td></tr>
+    <tr><td>U6 通分・約分</td><td>中1：分数を含む式、式の左右を同じように扱う感覚</td></tr>
+    <tr><td>U7-8 分数の加減乗除</td><td>中1：正負の分数計算（全単元の土台）</td></tr>
+    <tr><td>U9 割合（%・歩合）</td><td>中学：変化を割合で見る問題、統計で比べる問題</td></tr>
+    <tr><td>U10 比</td><td>中学：比例関係の文章題、拡大縮小した図形の比</td></tr>
+    <tr><td>U11 速さ</td><td>中学：速さ・時間・道のりの関係を式で読む問題</td></tr>
+    <tr><td>U12-14 面積・体積</td><td>中学：図形の長さ・面積・体積を考える土台</td></tr>
+    <tr><td>U15 比例・反比例</td><td>中1：比例y=ax・反比例y=a/x、グラフと式</td></tr>
+    <tr><td>U16 数直線・以上・未満</td><td>中1：正の数・負の数、数直線、範囲の表し方</td></tr>
+    <tr><td>U17 単位換算</td><td>全学年：計算問題の前提条件として常に登場</td></tr>
+    <tr><td>U18 統計・グラフ</td><td>中1：度数分布・ヒストグラム・相対度数・中央値</td></tr>
+    <tr><td>U19 角度・図形</td><td>中1-2：平行線の錯角・同位角、多角形の内角</td></tr>
+    <tr><td>U20-21 対称・拡大縮小</td><td>中学：同じ形・拡大した形を見抜く土台</td></tr>
+    <tr><td>U22 文字と式（□）</td><td>中1：文字式の出発点（□がxになるだけ）</td></tr>
+    <tr><td>U23 場合の数</td><td>中学：起こりうる全場合をもれなく数える問題</td></tr>
+    <tr><td>U24 四則計算・筆算</td><td>全学年：すべての計算の土台</td></tr>
+  </table>
+</div>
+
+<div class="bx bx-rule">
+  <strong>総復習としての領域チェック</strong><br>
+  A 数と計算：整数・小数・分数・概数・倍数約数・四則混合を確認。<br>
+  B 図形：面積、円、角度、対称、拡大縮小、立体を確認。<br>
+  C 測定・変化と関係：単位換算、速さ、割合、比、比例・反比例を確認。<br>
+  D データの活用：平均、表、割合読み取り、場合の数を確認。<br>
+  仕上げの見方：各単元で「計算できる」「文章から式にできる」「理由を説明できる」の3段階をチェックする。
+</div>
+
+<!-- 目次 -->
+<div class="toc">
+  <h2>📋 単元一覧</h2>
+  <ol>
+    <li><a href="#u1" class="weak">⚡ 演算順序（小4）← 今回テストで失点</a></li>
+    <li><a href="#u2" class="weak">⚡ 概数（小4）← 今回テストで失点</a></li>
+    <li><a href="#u3" class="weak">⚡ 分数・小数の変換（小5-6）← 今回テストで失点</a></li>
+    <li><a href="#u4" class="weak">⚡ 割合「残りの」（小6）← 今回テストで失点</a></li>
+    <li><a href="#u5">倍数・約数（小5）</a></li>
+    <li><a href="#u6">分数の基礎・通分（小4-5）</a></li>
+    <li><a href="#u7">分数の加減（小4-5）</a></li>
+    <li><a href="#u8">分数の乗除（小6）</a></li>
+    <li><a href="#u9">割合の基礎（小5-6）</a></li>
+    <li><a href="#u10">比（小6）</a></li>
+    <li><a href="#u11">速さ（小6）</a></li>
+    <li><a href="#u12">面積（小4-5）</a></li>
+    <li><a href="#u13">円の面積・円周（小5）</a></li>
+    <li><a href="#u14">体積（小5）</a></li>
+    <li><a href="#u15">比例・反比例（小6）</a></li>
+    <li><a href="#u16" class="weak">⚡ 整数の範囲・数直線・0と端点（小5-6→中1）</a></li>
+    <li><a href="#u17">単位換算（長さ・面積・体積・時間・速さ）</a></li>
+    <li><a href="#u18">平均・中央値・最頻値・表グラフの読み取り</a></li>
+    <li><a href="#u19">角度・図形の性質</a></li>
+    <li><a href="#u20">対称な図形（線対称・点対称）（小6）</a></li>
+    <li><a href="#u21">図形の拡大・縮小・縮尺（小6）</a></li>
+    <li><a href="#u22" class="weak">⚡ 文字と式（□・x を使った式）（小6→中1） ← 中学数学の出発点</a></li>
+    <li><a href="#u23">場合の数（もれなく数える）（小6）</a></li>
+    <li><a href="#u24">整数・小数の四則計算と筆算（小3-6）</a></li>
+  </ol>
+</div>
+
+<!-- ===== U1 演算順序 ===== -->
+<div class="unit-banner">
+  <span class="unit-num">単元 1</span>
+  <span class="unit-name">演算順序 ⚡ 今回テストで失点</span>
+  <span class="unit-time">目安 15〜20分</span>
+</div>
+<div class="sec th-red" id="u1">
+  <div class="sec-hd">
+    <h2>1. 演算順序</h2>
+    <span class="badge-grade">小4</span>
+    <span class="badge-weak">⚡ 今回失点</span>
+  </div>
+  <div class="sec-body">
+    <div class="bx bx-motiv">
+      中学1年生で「正負の数」を習った途端、<span class="red">−5×2+3 という計算で間違える</span>子が続出する。原因のほとんどは「左から順に計算してしまう」という小学校のクセ。今ここで演算順序を体に刷り込んでおけば、中学の計算問題が確実に点になる。
+    </div>
+    <div class="bx bx-def">
+      演算順序（計算の順番）には<strong>絶対ルール</strong>がある。<br>
+      ①カッコの中 → ②かけ算・わり算 → ③たし算・ひき算
+    </div>
+    <div class="bx bx-warn">
+      今回のミス【1(3)】：<span class="math">2/9 + 16/9 × 3/8</span><br>
+      <span class="red">❌ やってしまったこと：</span>左から順に 2/9＋16/9＝2 を先に計算してしまった<br>
+      <span class="grn">✅ 正しくは：</span>16/9 × 3/8 を先に計算（かけ算が先）→ 6/9 = 2/3 → 2/9 + 2/3 = 8/9
+    </div>
+    <div class="bx bx-rule">
+      <strong>ルール確認</strong><br>
+      <span class="math">a + b × c</span> → <span class="blue">b × c を先に計算してから</span>、a を足す<br>
+      <span class="math">( a + b ) × c</span> → <span class="blue">カッコ内の a + b を先に計算してから</span>、c をかける
+    </div>
+
+    <!-- 問1 基本 -->
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-1">問1 基本</span></div>
+      <div class="prob-q">次の計算をしなさい。<br>
+        (1) <strong>3 + 4 × 2</strong><br>
+        (2) <strong>（3 + 4）× 2</strong><br>
+        (3) <strong>20 ÷ 4 + 3 × 2</strong>
+      </div>
+      <button class="ans-btn" onclick="tog('a1-1')">答えを見る</button>
+      <div class="ans-box" id="a1-1">
+        <div class="ans-main">(1) 11　(2) 14　(3) 11</div>
+        <div class="step"><span>解説</span>(1) 4×2=8 を先に → 3+8=<strong>11</strong></div>
+        <div class="step"><span>解説</span>(2) (3+4)=7 を先に → 7×2=<strong>14</strong></div>
+        <div class="step"><span>解説</span>(3) 20÷4=5、3×2=6 を先に → 5+6=<strong>11</strong></div>
+        <div class="ans-why">「3+4=7、7×2=14」にしてしまいたくなるよね。でも (1) のカッコなし版は「4×2=8を先に！」というルール。この(1)(2)で答えが違うのは、カッコがどれだけ強力かを見せてくれている。この差、中学数学でも毎回出てくる！</div>
+      </div>
+    </div>
+
+    <!-- 問2 標準 -->
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-2">問2 標準</span></div>
+      <div class="prob-q">次の計算をしなさい。<br>
+        (1) <strong>1/2 + 1/4 × 2</strong><br>
+        (2) <strong>3/5 × 10 − 4 ÷ 2</strong><br>
+        (3) <strong>2 × (1/3 + 1/6) − 1/4</strong>
+      </div>
+      <button class="ans-btn" onclick="tog('a1-2')">答えを見る</button>
+      <div class="ans-box" id="a1-2">
+        <div class="ans-main">(1) 1　(2) 4　(3) 3/4</div>
+        <div class="step"><span>判断</span>式の中に × や ÷ がある → そこから先に。カッコがある → カッコが最優先。この判断を「計算の前」に行うのが速く正確に解くコツ！</div>
+        <div class="step"><span>解説(1)</span>先に 1/4×2=1/2。残った式は 1/2+1/2=<strong>1</strong></div>
+        <div class="step"><span>解説(2)</span>先に 3/5×10=6、4÷2=2。最後に 6−2=<strong>4</strong></div>
+        <div class="step"><span>解説(3)</span>カッコ内：1/3+1/6=2/6+1/6=3/6=1/2 → 2×1/2=1 → 1−1/4=<strong>3/4</strong></div>
+        <div class="ans-why">「左から順に計算してしまう」のが最も多いミス。解くときにまず式を眺めて「×・÷はどこにある？」を確認してから鉛筆を動かす。この習慣が中学数学でも絶対に活きる！</div>
+      </div>
+    </div>
+
+    <!-- 問3 標準+ -->
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-2">問3 標準+</span></div>
+      <div class="prob-q">次の□に入る数を求めなさい。<br>
+        <strong>□ × 3 + 4 = 19</strong>
+      </div>
+      <button class="ans-btn" onclick="tog('a1-3')">答えを見る</button>
+      <div class="ans-box" id="a1-3">
+        <div class="ans-main">□ = 5</div>
+        <div class="step"><span>式の見方</span>□×3 が先に計算され、そのあと +4 されて 19 になっている。</div>
+        <div class="step"><span>逆算1</span>最後に足された 4 を先に戻す：19−4=15 → □×3=15</div>
+        <div class="step"><span>逆算2</span>3倍して 15 だから、15÷3=<strong>5</strong></div>
+        <div class="ans-why">逆算のコツは「最後にした計算から逆に戻す」こと。ここでは最後に +4 されているので先に 4 を引き、次に 3倍を戻すために3で割る。中学ではこの考えに別の名前が付くが、今は小学校の逆算として確実にできればよい。</div>
+      </div>
+    </div>
+
+    <!-- 問4 今回テストと同型 -->
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-2">問4 今回テスト同型</span></div>
+      <div class="prob-q">次の計算をしなさい。<strong>（今回テスト1(3)と同じ形）</strong><br>
+        (1) <strong>2/9 + 16/9 × 3/8</strong>（今回のやり直し）<br>
+        (2) <strong>1/6 + 3/4 × 8/9</strong>
+      </div>
+      <button class="ans-btn" onclick="tog('a1-4')">答えを見る</button>
+      <div class="ans-box" id="a1-4">
+        <div class="ans-main">(1) 8/9　(2) 5/6</div>
+        <div class="step"><span>判断</span>分数でもルールは同じ。<strong>足す前に、かけ算を先に終わらせる。</strong></div>
+        <div class="step"><span>解説(1)</span>16/9×3/8 は約分して 2/3。したがって 2/9+2/3=2/9+6/9=<strong>8/9</strong></div>
+        <div class="step"><span>解説(2)</span>3/4×8/9 は約分して 2/3。したがって 1/6+2/3=1/6+4/6=<strong>5/6</strong></div>
+        <div class="ans-why">今回のテスト1(3)と全く同じ形！「先に 2/9+16/9=2 と足してしまう」誤答は、分数が入ったことで×÷が見えにくくなるから起きる。式を見た瞬間に「×がある！先に囲もう」と反射的に動けるようにしよう。今日ここを直すとテストで絶対に点が上がる！</div>
+      </div>
+    </div>
+
+    <!-- 問5 思考力 -->
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-3">問5 思考力</span></div>
+      <div class="prob-q">次の式にカッコを1つつけて、答えが最も大きくなるようにしなさい。<br>
+        <strong>3 + 4 × 2 − 1</strong>
+      </div>
+      <button class="ans-btn" onclick="tog('a1-5')">答えを見る</button>
+      <div class="ans-box" id="a1-5">
+        <div class="ans-main">3 + 4 × (2 − 1) → 最大ではない。<br>最大は (3 + 4) × 2 − 1 = <strong>13</strong></div>
+        <div class="step"><span>解説</span>カッコの位置を試す：<br>
+          (3+4)×2−1 = 7×2−1 = 14−1 = <strong>13</strong><br>
+          3+(4×2)−1 = 3+8−1 = <strong>10</strong>（カッコなしと同じ）<br>
+          3+4×(2−1) = 3+4=<strong>7</strong></div>
+        <div class="ans-why">これができると中学で「式の工夫（効率よく計算する）」問題でスパッと差がつく。計算順を変えると答えが変わるという感覚を、こういう探索型問題で鍛えておこう！</div>
+      </div>
+    </div>
+
+    <!-- 問6 思考力+ -->
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-3">問6 参考：中学接続</span></div>
+      <div class="prob-q">次の計算をしなさい。<br>
+        <strong>−5 × 2 + 3</strong>（参考：中学で学ぶ正負の数）
+      </div>
+      <button class="ans-btn" onclick="tog('a1-6')">答えを見る</button>
+      <div class="ans-box" id="a1-6">
+        <div class="ans-main">−7</div>
+        <div class="step"><span>解説</span>−5×2=<span class="red">−10</span> を先に → −10+3=<strong>−7</strong></div>
+        <div class="ans-why">これは先取り確認。中学で負の数が出てきても、カッコ・かけ算わり算・たし算ひき算の順番は変わらない。ここでは「×が先」という小学校で学んだルールだけを使っている。</div>
+      </div>
+    </div>
+
+    <div class="bx bx-link">
+      中学で負の数が出ても、計算順序の土台は小学校と同じ。ここで身につけるべきことは「式を見たら、先にする計算を丸で囲む」習慣。先取り記号に気を取られず、まず順序を確認する。
+    </div>
+    <div class="self-check">この単元の達成度：
+      <label><input type="radio" name="sc1" value="ok"> できた</label>
+      <label><input type="radio" name="sc1" value="so"> もう少し</label>
+      <label><input type="radio" name="sc1" value="ng"> 難しかった</label>
+    </div>
+  </div>
+</div>
+
+<!-- ===== U2 概数 ===== -->
+<div class="unit-banner">
+  <span class="unit-num">単元 2</span>
+  <span class="unit-name">概数（がい数） ⚡ 今回テストで失点</span>
+  <span class="unit-time">目安 20〜25分</span>
+</div>
+<div class="sec th-red" id="u2">
+  <div class="sec-hd">
+    <h2>2. 概数（がい数）</h2>
+    <span class="badge-grade">小4</span>
+    <span class="badge-weak">⚡ 今回失点</span>
+  </div>
+  <div class="sec-body">
+    <div class="bx bx-motiv">
+      中学でも「小数第2位を四捨五入して答えよ」「整数で答えよ」という問題が毎回出てくる。「上から2桁の概数」と「百の位まで」の違いで失点し続ける子は多い。今ここで3種類（四捨五入・切り上げ・切り捨て）と「上からn桁」の意味を完全に固めよう。
+    </div>
+    <div class="bx bx-def">
+      <strong>概数</strong>：ある位で四捨五入して表した「おおよその数」<br>
+      ・<strong>四捨五入</strong>：切り捨てる位の数が 0〜4 → 切り捨て、5〜9 → 切り上げ
+    </div>
+    <div class="bx bx-warn">
+      今回のミス【6(1)】：「上から2桁の概数」で 700kcal と答えた（正解 680kcal）<br>
+      <span class="red">❌ やってしまったこと：</span>「上から2桁」を「百の位で四捨五入」と混同した<br>
+      <span class="grn">✅ 正しくは：</span>「上から2桁を残す」= 上から3桁目を見て四捨五入<br>
+      例：678 を上から2桁の概数に → 残すのは「6」と「7」→ 次の一の位「8」を見て切り上げ → <strong>680</strong>
+    </div>
+    <div class="bx bx-rule">
+      <strong>「上からn桁の概数」の作り方</strong><br>
+      まず「残す数字」を左から n 個決める。次に、そのすぐ右の数字を見て四捨五入する。<br>
+      <span class="red">位の名前で覚えない。</span> 3桁の数なら上から3桁目は一の位、4桁の数なら十の位になる。
+      <br>
+      例：3,847を「上から2桁の概数」に<br>
+      → 上から3桁目は「4」→ 4＜5 なので切り捨て → <strong>3,800</strong><br>
+      <br>
+      例：3,851を「上から2桁の概数」に<br>
+      → 上から3桁目は「5」→ 5≥5 なので切り上げ → <strong>3,900</strong>
+    </div>
+
+    <table class="ex">
+      <tr><th>指示のことば</th><th>見る位（四捨五入する位）</th><th>残る最小の位</th><th>例 (1,256)</th></tr>
+      <tr><td>上から1桁の概数</td><td>上から2桁目（百の位）</td><td>千の位</td><td>1,000</td></tr>
+      <tr><td>上から2桁の概数</td><td>上から3桁目（十の位）</td><td>百の位</td><td>1,300</td></tr>
+      <tr><td>十の位で四捨五入（百の位まで）</td><td>十の位</td><td>百の位</td><td>1,300</td></tr>
+      <tr><td>百の位で四捨五入（千の位まで）</td><td>百の位</td><td>千の位</td><td>1,000</td></tr>
+    </table>
+    <div style="font-size:12px;color:#607086;margin:4px 0 10px 0">※「上から2桁」と「十の位まで」は4桁の数なら同じ結果になるが、桁数が変わると見る位も変わる。位の名前だけで覚えないこと。</div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-1">問1 基本</span></div>
+      <div class="prob-q">次の数を「上から2桁の概数」で表しなさい。<br>
+        (1) <strong>3,672</strong>　(2) <strong>8,450</strong>　(3) <strong>645</strong>
+      </div>
+      <button class="ans-btn" onclick="tog('a2-1')">答えを見る</button>
+      <div class="ans-box" id="a2-1">
+        <div class="ans-main">(1) 3,700　(2) 8,500　(3) 650</div>
+        <div class="step"><span>判断</span>上から2桁なので、左から2個の数字を残し、3個目の数字で四捨五入する。</div>
+        <div class="step"><span>解説(1)</span>3,672 は「3」「6」を残す。次の「7」は5以上 → 3,600 が 3,700 に切り上がる。</div>
+        <div class="step"><span>解説(2)</span>8,450 は「8」「4」を残す。次の「5」は5以上 → 8,400 が 8,500 に切り上がる。</div>
+        <div class="step"><span>解説(3)</span>645 は「6」「4」を残す。次の「5」は5以上 → 640 が <strong>650</strong> に切り上がる。</div>
+        <div class="ans-why">ここが差がつく！「上から2桁」と言われたら「左から2個の数字が残る」と覚える。645なら 6 と 4 が残り、次の5で切り上がって 650。「上から2桁 = 百の位までに四捨五入」と混同する子が多いが、桁数が変わると位も変わるから位の名前で覚えない方がいい！</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-1">問2 基本</span></div>
+      <div class="prob-q">次の数を「百の位で四捨五入して、千の位までの概数」にしなさい。<br>
+        (1) <strong>3,672</strong>　(2) <strong>5,450</strong>　(3) <strong>7,500</strong>
+      </div>
+      <button class="ans-btn" onclick="tog('a2-2')">答えを見る</button>
+      <div class="ans-box" id="a2-2">
+        <div class="ans-main">(1) 4,000　(2) 5,000　(3) 8,000</div>
+        <div class="step"><span>判断</span>千の位まで残すので、百の位を見て四捨五入する。</div>
+        <div class="step"><span>解説(1)</span>3,672 は百の位「6」が5以上 → 千の位が1増えて <strong>4,000</strong></div>
+        <div class="step"><span>解説(2)</span>5,450 は百の位「4」が4以下 → そのまま <strong>5,000</strong></div>
+        <div class="step"><span>解説(3)</span>7,500 は百の位「5」が5以上 → 千の位が1増えて <strong>8,000</strong></div>
+        <div class="ans-why">「百の位で四捨五入 → 千の位まで残る」という言葉の構造を理解しよう。四捨五入する位の一つ上の位が「残る最小の位」になる。この感覚を持っていると、どんな概数問題でも迷わない！</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-2">問3 標準（今回テスト同型）</span></div>
+      <div class="prob-q">カレー1人分 423kcal、ご飯1人分 252kcal。<br>
+        合計カロリーを「上から2桁の概数」で表しなさい。
+      </div>
+      <button class="ans-btn" onclick="tog('a2-3')">答えを見る</button>
+      <div class="ans-box" id="a2-3">
+        <div class="ans-main">680kcal</div>
+        <div class="step"><span>手順</span>まず正確に計算：423+252=<strong>675</strong></div>
+        <div class="step"><span>概数</span>675 の上から3桁目（一の位）は「5」→ 切り上げ → <strong>680</strong></div>
+        <div class="ans-why">今回のテスト6(1)と全く同じ形！675の「上から2桁」= 「6」「7」を残す = 680。「700」にしてしまったのは「上から1桁（=上から1つの数字だけ残す）」の計算。「何桁残すか」と「何桁目で四捨五入するか」をセットで確認する癖をつけよう！</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-2">問4 標準</span></div>
+      <div class="prob-q">ある整数を「百の位で四捨五入して、千の位までの概数」にすると 15,000 になった。<br>
+        元の数として考えられる範囲を、ことばで書きなさい。
+      </div>
+      <button class="ans-btn" onclick="tog('a2-4')">答えを見る</button>
+      <div class="ans-box" id="a2-4">
+        <div class="ans-main">14,500 以上 15,500 未満</div>
+        <div class="step"><span>最小</span>15,000 に切り上がる最小は 14,500。14,499 は 14,000 になってしまう。</div>
+        <div class="step"><span>最大</span>15,000 のまま切り捨てられる最大は 15,499。15,500 は 16,000 に上がる。</div>
+        <div class="step"><span>範囲</span>つまり <strong>14,500以上、15,500未満</strong>（整数なら14,500〜15,499）</div>
+        <div class="ans-why">「以上」はその数を入れる、「未満」はその数を入れない。概数の範囲問題は、境目の数を入れるか入れないかを丁寧に確認するのが最重要。まずことばで正しく範囲を言えるようにしよう。</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-3">問5 思考力</span></div>
+      <div class="prob-q">A市の人口は「上から2桁の概数で 34 万人」である。<br>
+        A市の実際の人口として考えられる最小値と最大値を答えなさい。
+      </div>
+      <button class="ans-btn" onclick="tog('a2-5')">答えを見る</button>
+      <div class="ans-box" id="a2-5">
+        <div class="ans-main">最小 335,000人　最大 344,999人</div>
+        <div class="step"><span>解説</span>34万＝340,000 を上から2桁の概数にする → 上から3桁目（千の位）で四捨五入</div>
+        <div class="step"><span>解説</span>千の位が5以上 → 340,000 に切り上げられる最小値は <strong>335,000</strong></div>
+        <div class="step"><span>解説</span>千の位が4以下 → 340,000 のまま切り捨てられる最大値は <strong>344,999</strong></div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-3">問6 思考力</span></div>
+      <div class="prob-q">「一の位で四捨五入して、十の位までの概数にすると 500 になる整数」は、どんな整数ですか。<br>
+        考えられる整数の範囲を、ことばで表しなさい。
+      </div>
+      <button class="ans-btn" onclick="tog('a2-6')">答えを見る</button>
+      <div class="ans-box" id="a2-6">
+        <div class="ans-main">495以上、505未満（整数なら495〜504）</div>
+        <div class="step"><span>最小</span>494 は 490 になる。495 は一の位5で切り上がり、500 になる。</div>
+        <div class="step"><span>最大</span>504 は 500 になる。505 は 510 に切り上がる。</div>
+        <div class="step"><span>範囲</span><strong>495以上、505未満</strong>。整数なので 495,496,...,504。</div>
+        <div class="ans-why">境目だけを確認して終わらず、「494はだめ」「495は入る」「504は入る」「505はだめ」と実際に試すとミスが減る。まずはことばで範囲を正しく言えることを優先する。</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-1">問7 基本（切り捨て・切り上げ）</span></div>
+      <div class="prob-q">次の数を指示通りに処理しなさい。<br>
+        (1) <strong>3,640 を百の位で切り捨て</strong>（千の位までの概数にする）<br>
+        (2) <strong>3,640 を百の位で切り上げ</strong>（千の位までの概数にする）<br>
+        (3) <strong>2,450 を十の位で切り捨て</strong>（百の位までの概数にする）
+      </div>
+      <button class="ans-btn" onclick="tog('a2-7')">答えを見る</button>
+      <div class="ans-box" id="a2-7">
+        <div class="ans-main">(1) 3,000　(2) 4,000　(3) 2,400</div>
+        <div class="step"><span>切り捨てとは</span>その位の数を強制的に0にすること。数字が何であっても関係なし。</div>
+        <div class="step"><span>切り上げとは</span>その位の数が1以上なら、1つ上の位を+1してその位以下を0にすること。</div>
+        <div class="step"><span>解説(1)</span>3,640 の百の位「6」を強制的に0にする → <strong>3,000</strong>（切り捨て）</div>
+        <div class="step"><span>解説(2)</span>3,640 の百の位「6」は1以上なので、千の位を+1して 4,000。百の位以下は0 → <strong>4,000</strong>（切り上げ）</div>
+        <div class="step"><span>解説(3)</span>2,450 の十の位「5」を強制的に0にする → <strong>2,400</strong>（切り捨て）</div>
+        <div class="ans-why">四捨五入・切り上げ・切り捨ては「3きょうだい」！四捨五入は5を基準に切り捨てか切り上げかを決める。切り捨ては「何があっても捨てる（0にする）」。切り上げは「1でもあれば上げる（+1して下を0にする）」。この3つの違いを今ここで整理しておくと、小数の割り算で「小数第2位を四捨五入して答えよ」などの問題でも迷わない。</div>
+      </div>
+    </div>
+
+    <div class="bx bx-link">
+      概数の3種類（四捨五入・切り上げ・切り捨て）は、中学以降の計算でも随所に登場する。たとえば「小数第1位を四捨五入して整数で答えよ」「人数を切り捨てて…」など。今ここで「どの位を見るか」「その位の数がいくつ以上なら上げるか」を確実に判断できるようにしよう。概数の範囲問題（以上・未満）は、中学で数量の範囲を記号で表すときの出発点にもなる！
+    </div>
+    <div class="self-check">この単元の達成度：
+      <label><input type="radio" name="sc2" value="ok"> できた</label>
+      <label><input type="radio" name="sc2" value="so"> もう少し</label>
+      <label><input type="radio" name="sc2" value="ng"> 難しかった</label>
+    </div>
+  </div>
+</div>
+
+<!-- ===== U3 分数小数変換 ===== -->
+<div class="unit-banner">
+  <span class="unit-num">単元 3</span>
+  <span class="unit-name">分数・小数の変換 ⚡ 今回テストで失点</span>
+  <span class="unit-time">目安 20〜25分</span>
+</div>
+<div class="sec th-red" id="u3">
+  <div class="sec-hd">
+    <h2>3. 分数・小数の変換</h2>
+    <span class="badge-grade">小5〜6</span>
+    <span class="badge-weak">⚡ 今回失点</span>
+  </div>
+  <div class="sec-body">
+    <div class="bx bx-motiv">
+      中学1年生で「−9/5 は小数でどのくらい？」「1/4 と 0.3 どちらが大きい？」という問題に出会う。分数と小数を自由に変換できないと、こういう問題で判断が止まる。9÷5=1.8 を即答できるかどうかが、中1最初の負の数を含む計算で差をつけるポイントになる。
+    </div>
+    <div class="bx bx-def">
+      <strong>小数 → 分数</strong>：0.3 = 3/10、0.25 = 25/100 = 1/4<br>
+      <strong>分数 → 小数</strong>：分子 ÷ 分母　例 3/4 = 3÷4 = 0.75
+    </div>
+    <div class="bx bx-warn">
+      今回のミス【4(5)】：−9/5 の大きさを考える前に、9/5 を小数に直すところで混乱<br>
+      <span class="red">❌ やってしまったこと：</span>9÷5 を正しく計算できなかった（または 9/5 = 9×5 = 45 と誤解）<br>
+      <span class="grn">✅ 正しくは：</span>9÷5 = 1.8　（9/5 = 1と4/5 = 1.8）。まず小学校範囲の分数→小数変換を固める。
+    </div>
+    <div class="bx bx-rule">
+      <strong>帯分数 ↔ 仮分数の変換</strong><br>
+      帯分数 → 仮分数：2と3/4 = (2×4+3)/4 = 11/4<br>
+      仮分数 → 帯分数：9/5 = 5/5 + 4/5 = 1と4/5 = 1.8<br>
+      <br>
+      <strong>よく出る分数↔小数の対応（暗記推奨）</strong><br>
+      1/2=0.5　1/4=0.25　3/4=0.75　1/5=0.2　2/5=0.4　3/5=0.6　4/5=0.8<br>
+      1/3≈0.333…　2/3≈0.666…　1/8=0.125
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-1">問1 基本</span></div>
+      <div class="prob-q">次の分数を小数に直しなさい。<br>
+        (1) <strong>3/5</strong>　(2) <strong>7/4</strong>　(3) <strong>9/5</strong>　(4) <strong>11/8</strong>
+      </div>
+      <button class="ans-btn" onclick="tog('a3-1')">答えを見る</button>
+      <div class="ans-box" id="a3-1">
+        <div class="ans-main">(1) 0.6　(2) 1.75　(3) 1.8　(4) 1.375</div>
+        <div class="step"><span>解説(3)</span>9÷5: まず 5×1=5、余り 9−5=4。次に 4÷5=0.8。合わせて <strong>1.8</strong>　← 今回テスト4(5)の正解がここ！</div>
+        <div class="step"><span>解説(4)</span>11÷8: まず 8×1=8、余り 11−8=3。次に 3÷8=0.375。合わせて <strong>1.375</strong></div>
+        <div class="ans-why">「9÷5ってどうやるの？」と思ったら、「9を5で割る → 1余り4 → 余りの4を10倍して40、40÷5=8 → 0.8」という筆算の流れ。今回のテストでも、まず 9/5=1.8 に直せるかが土台。9÷5=1.8 は暗記レベルに！</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-1">問2 基本</span></div>
+      <div class="prob-q">次の小数を分数に直しなさい（既約分数で）。<br>
+        (1) <strong>0.4</strong>　(2) <strong>0.75</strong>　(3) <strong>1.6</strong>　(4) <strong>2.25</strong>
+      </div>
+      <button class="ans-btn" onclick="tog('a3-2')">答えを見る</button>
+      <div class="ans-box" id="a3-2">
+        <div class="ans-main">(1) 2/5　(2) 3/4　(3) 8/5　(4) 9/4</div>
+        <div class="step"><span>解説(3)</span>1.6 = 16/10 = <strong>8/5</strong></div>
+        <div class="step"><span>解説(4)</span>2.25 = 225/100 = 9/4 → 帯分数で 2と1/4</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-2">問3 標準（大小比較）</span></div>
+      <div class="prob-q">次の数を小さい順に並べなさい。<br>
+        <strong>9/2　3.1　9/5　5　0.5　2</strong>
+      </div>
+      <button class="ans-btn" onclick="tog('a3-3')">答えを見る</button>
+      <div class="ans-box" id="a3-3">
+        <div class="ans-main">0.5 ＜ 9/5 ＜ 2 ＜ 3.1 ＜ 9/2 ＜ 5</div>
+        <div class="step"><span>変換</span>9/2 = 4.5、9/5 = 1.8 に変換してから比較</div>
+        <div class="step"><span>解説</span>小数で見ると、0.5、1.8、2、3.1、4.5、5 の順。</div>
+        <div class="ans-why">分数と小数が混ざった大小比較では、同じ形にそろえるのが先。9/5=1.8 を素早く出せると、数直線上の位置がはっきり見える。</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-2">問4 標準</span></div>
+      <div class="prob-q">次の計算をしなさい（分数と小数が混在）。<br>
+        (1) <strong>3/4 + 0.5</strong>　(2) <strong>1.2 × 5/6</strong>
+      </div>
+      <button class="ans-btn" onclick="tog('a3-4')">答えを見る</button>
+      <div class="ans-box" id="a3-4">
+        <div class="ans-main">(1) 5/4（=1.25）　(2) 1</div>
+        <div class="step"><span>解説(1)</span>0.5=1/2 → 3/4+1/2=3/4+2/4=<strong>5/4</strong></div>
+        <div class="step"><span>解説(2)</span>1.2=6/5 → 6/5×5/6=<strong>1</strong></div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-3">問5 思考力</span></div>
+      <div class="prob-q">次の5つの数の中から、0に2番目に近い数を答えなさい。<br>
+        <strong>3.1　5　2　9/5　0.5</strong>
+      </div>
+      <button class="ans-btn" onclick="tog('a3-5')">答えを見る</button>
+      <div class="ans-box" id="a3-5">
+        <div class="ans-main">9/5</div>
+        <div class="step"><span>判断</span>聞かれているのは「大きい順」ではなく「0から近い順」。</div>
+        <div class="step"><span>変換</span>9/5=1.8</div>
+        <div class="step"><span>近い順</span>0.5 → 1.8 → 2 → 3.1 → 5　→ 2番目は 1.8</div>
+        <div class="step"><span>戻す</span>1.8に対応する元の数は <strong>9/5</strong></div>
+        <div class="ans-why">「0に近い数」を聞かれているので、単に大きい・小さいで並べない。分数は小数に直し、0からどれだけ離れているかを比べる。</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-3">問6 参考：中学接続（先取り）</span></div>
+      <div class="prob-q">（今回テスト5(6)と同型・先取り確認）<br>
+        次の3つの分数の和を計算しなさい。<br>
+        <strong>−5/4 ＋ 7/10 ＋ (−1/5)</strong><br>
+        <span style="font-size:12px;color:#607086">※マイナスの分数は中1で正式に学ぶ。今は「マイナスがついた分数の計算」として通分だけに集中してみよう。</span>
+      </div>
+      <button class="ans-btn" onclick="tog('a3-6')">答えを見る</button>
+      <div class="ans-box" id="a3-6">
+        <div class="ans-main">−3/4</div>
+        <div class="step"><span>通分の判断</span>分母が 4・10・5 でバラバラ。まず最小公倍数を求める → 20</div>
+        <div class="step"><span>通分</span>−5/4=−25/20、7/10=14/20、−1/5=−4/20</div>
+        <div class="step"><span>計算</span>(−25+14−4)/20 = −15/20 = <strong>−3/4</strong></div>
+        <div class="ans-why">マイナスの分数を通分するとき「−5/4 を通分したら +25/20 になった」という符号消えミスが頻出！マイナスは「分子の荷物」として最初から最後まで一緒に持ち歩く。(−25+14−4)/20 = −15/20 = −3/4 という計算の流れを、紙に書いて確認しよう。</div>
+      </div>
+    </div>
+
+    <div class="unit-div"></div>
+    <div class="bx bx-rule">
+      <strong>小数の計算の手順</strong><br>
+      たし算・ひき算：小数点をたてにそろえて計算する<br>
+      かけ算：小数点を無視して計算し、最後に小数点を移す<br>
+      例：2.4×1.5 → 24×15=360 → 小数点2つ分左へ → <strong>3.6</strong><br><br>
+      割り算：割る数の小数点を整数になるまで右へ移し、割られる数も同じ数だけ移す<br>
+      例：3.6÷1.2 → 36÷12=<strong>3</strong>
+    </div>
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-1">補足問題 小数の計算</span></div>
+      <div class="prob-q">次の計算をしなさい。<br>
+        (1) <strong>3.4 + 0.86</strong>　(2) <strong>5.2 − 1.75</strong>　(3) <strong>1.8 × 0.5</strong>　(4) <strong>2.4 × 1.5</strong>　(5) <strong>3.6 ÷ 0.4</strong>　(6) <strong>0.72 ÷ 0.9</strong>
+      </div>
+      <button class="ans-btn" onclick="tog('a3-sup')">答えを見る</button>
+      <div class="ans-box" id="a3-sup">
+        <div class="ans-main">(1) 4.26　(2) 3.45　(3) 0.9　(4) 3.6　(5) 9　(6) 0.8</div>
+        <div class="step"><span>判断</span>たし算・ひき算は小数点をそろえる。かけ算は整数のように計算して小数点を戻す。割り算は割る数が整数になるように両方を同じだけ動かす。</div>
+        <div class="step"><span>解説(1)</span>3.40+0.86=<strong>4.26</strong>（小数点をそろえる）</div>
+        <div class="step"><span>解説(2)</span>5.20−1.75=<strong>3.45</strong>（5.2を5.20として計算）</div>
+        <div class="step"><span>解説(3)</span>18×5=90。小数点は合計2つ → <strong>0.9</strong></div>
+        <div class="step"><span>解説(4)</span>24×15=360。小数点2つ → <strong>3.6</strong></div>
+        <div class="step"><span>解説(5)</span>3.6÷0.4 → 36÷4=<strong>9</strong>（両方10倍して小数点を消す）</div>
+        <div class="step"><span>解説(6)</span>0.72÷0.9 → 7.2÷9=<strong>0.8</strong>（両方10倍）</div>
+        <div class="ans-why">小数計算は「小数点をどう扱うか」がすべて。たし算・ひき算は小数点をそろえる、かけ算は最後に小数点を戻す、わり算は割る数を整数にする。この3つを混ぜないようにしよう。</div>
+      </div>
+    </div>
+
+    <div class="bx bx-link">
+      この単元の中心は、分数を小数に直す力と、小数を分数に直す力。9/5=1.8 のような変換は、小学校の分数・小数の復習として必ず固めたい。まずは「分子÷分母」を正確にできるようにしよう。
+    </div>
+    <div class="self-check">この単元の達成度：
+      <label><input type="radio" name="sc3" value="ok"> できた</label>
+      <label><input type="radio" name="sc3" value="so"> もう少し</label>
+      <label><input type="radio" name="sc3" value="ng"> 難しかった</label>
+    </div>
+  </div>
+</div>
+
+<!-- ===== U4 割合「残りの」 ===== -->
+<div class="unit-banner">
+  <span class="unit-num">単元 4</span>
+  <span class="unit-name">割合「残りの〜」の文章題 ⚡ 今回テストで失点</span>
+  <span class="unit-time">目安 20〜25分</span>
+</div>
+<div class="sec th-red" id="u4">
+  <div class="sec-hd">
+    <h2>4. 割合「残りの〜」の文章題</h2>
+    <span class="badge-grade">小6</span>
+    <span class="badge-weak">⚡ 今回失点</span>
+  </div>
+  <div class="sec-body">
+    <div class="bx bx-motiv">
+      「残りの〜割」という表現は中学の文章題に何度も登場する。「全体の3/4」と「残りの3/4」を読み間違えると、式を作る前の段階で詰まってしまう。今回テストで出た「残りの3/4にパンジー」という問題は、中1の文章題で最もよく出るパターンそのもの。今日ここで完全に仕上げよう。
+    </div>
+    <div class="bx bx-def">
+      <strong>割合</strong>：全体を1（または100%）としたとき、部分が何倍（何%）かを表す数<br>
+      <span class="math">割合 = 比べる量 ÷ もとにする量</span><br>
+      <span class="math">比べる量 = もとにする量 × 割合</span>
+    </div>
+    <div class="bx bx-warn">
+      今回のミス【2(3)】：花だんの問題（全体を□として、1/3チューリップ、残りの3/4にパンジー）<br>
+      <span class="red">❌ 落とし穴：</span>「残りの3/4」を「全体の3/4」と読み間違える<br>
+      <span class="grn">✅ 正しくは：</span>「残りの3/4」= 「（全体−チューリップ）の 3/4」<br>
+      チューリップ＝□×1/3、残り＝□×2/3、パンジー＝□×2/3×3/4＝□×1/2<br>
+      何も植えない＝□×2/3×1/4＝□×1/6＝4m² → □＝24m²
+    </div>
+    <div class="bx bx-rule">
+      <strong>「残りの〜」問題の解法</strong><br>
+      ① 全体を □ または 1 と置く<br>
+      ② 第1の部分を引いて「残り」を求める<br>
+      ③ 「残り」に割合をかけて第2の部分を求める<br>
+      ④ 残った部分（何も植えないなど）を求める<br>
+      ⑤ 実際の数値から全体を逆算する
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-1">問1 基本</span></div>
+      <div class="prob-q">全体を100とする。<br>
+        ①全体の1/4を取り除いた。残りはいくつか。<br>
+        ②残りの2/5を使った。使った量はいくつか。<br>
+        ③最終的に残るのはいくつか。
+      </div>
+      <button class="ans-btn" onclick="tog('a4-1')">答えを見る</button>
+      <div class="ans-box" id="a4-1">
+        <div class="ans-main">① 75　② 30　③ 45</div>
+        <div class="step"><span>解説①</span>100×(1−1/4) = 100×3/4 = <strong>75</strong></div>
+        <div class="step"><span>解説②</span>75×2/5 = <strong>30</strong>　← 「残り75」の2/5！全体の2/5ではない</div>
+        <div class="step"><span>解説③</span>75−30 = <strong>45</strong></div>
+        <div class="ans-why">「残りの」という3文字が出た瞬間、基準が全体から「残り」に切り替わる！②で75×2/5を計算するとき「全体100の2/5 = 40」ではなく「残り75の2/5 = 30」なのが正しい。まずこの「基準スイッチ」をしっかり感じ取ろう。ここさえ分かれば4単元目の文章題はもう怖くない！</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-1">問2 基本</span></div>
+      <div class="prob-q">あるクラスの生徒の1/3は男子で、残りの1/2は理系希望です。<br>
+        理系希望の女子は全体の何分の何ですか。
+      </div>
+      <button class="ans-btn" onclick="tog('a4-2')">答えを見る</button>
+      <div class="ans-box" id="a4-2">
+        <div class="ans-main">1/3</div>
+        <div class="step"><span>判断</span>「残り」は男子を除いた女子全体を指す。</div>
+        <div class="step"><span>女子</span>全体の 1−1/3＝2/3</div>
+        <div class="step"><span>理系希望</span>女子の半分なので 2/3×1/2＝<strong>1/3</strong></div>
+        <div class="ans-why">「残りの1/2」を「全体の1/2 = 0.5」と読み間違えたくなる気持ち、よく分かる！でも「残り」と言ったら、その前の操作後の量が新しい「全体 = 1」になる。「もとにする量が変わった」を意識するだけでこの種の問題が全部解けるようになる！</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-2">問3 標準（今回テスト2(3)やり直し）</span></div>
+      <div class="prob-q">花だんがあります。全体の1/3にチューリップを植え、<br>
+        残りの3/4にパンジーを植えました。<br>
+        何も植えていない面積が 4m² のとき、花だん全体の面積を求めなさい。
+      </div>
+      <button class="ans-btn" onclick="tog('a4-3')">答えを見る</button>
+      <div class="ans-box" id="a4-3">
+        <div class="ans-main">24m²</div>
+        <div class="step"><span>手順①</span>全体を □ m² とする</div>
+        <div class="step"><span>手順②</span>チューリップ：□ × 1/3</div>
+        <div class="step"><span>手順③</span>残り：□ × 2/3</div>
+        <div class="step"><span>手順④</span>パンジー：□ × 2/3 × 3/4 = □ × 1/2</div>
+        <div class="step"><span>手順⑤</span>何も植えない：□ × 2/3 × 1/4 = □ × 1/6</div>
+        <div class="step"><span>手順⑥</span>□ × 1/6 = 4 → □ = 4×6 = <strong>24</strong></div>
+        <div class="ans-why">今回のテスト2(3)のやり直し！「残りの3/4」は全体の3/4ではなく、チューリップを植えた後の残りの3/4。図に「全体→チューリップ→残り→パンジー→何も植えない」と順番を書き、4m²が最後に残った部分だと確認してから逆算しよう。</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-2">問4 標準</span></div>
+      <div class="prob-q">あるケーキを3人で分けます。Aは全体の2/5、<br>
+        Bは残りの1/2、Cは残りをもらいました。<br>
+        Cのケーキは全体の何分の何ですか。
+      </div>
+      <button class="ans-btn" onclick="tog('a4-4')">答えを見る</button>
+      <div class="ans-box" id="a4-4">
+        <div class="ans-main">3/10</div>
+        <div class="step"><span>A</span>2/5</div>
+        <div class="step"><span>残り</span>1−2/5=3/5</div>
+        <div class="step"><span>B</span>3/5×1/2=3/10</div>
+        <div class="step"><span>C</span>3/5−3/10=6/10−3/10=<strong>3/10</strong></div>
+        <div class="ans-why">Bがもらうのは「残り3/5の半分」で、「全体1の半分=1/2」ではない！三段階の「残り」問題は、各段階で「今の基準は何か」をメモしながら解く。C=3/10 という答えを最後に検算：2/5+3/10+3/10=4/10+3/10+3/10=10/10=1。合計が1（全体）になれば正しい！</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-3">問5 思考力</span></div>
+      <div class="prob-q">ある水槽に水が入っています。1日目に全体の1/3を使い、<br>
+        2日目に残りの2/5を使ったら、残りが 24L になりました。<br>
+        最初の水の量を求めなさい。
+      </div>
+      <button class="ans-btn" onclick="tog('a4-5')">答えを見る</button>
+      <div class="ans-box" id="a4-5">
+        <div class="ans-main">60L</div>
+        <div class="step"><span>1日目後</span>全体×(1−1/3)=全体×2/3</div>
+        <div class="step"><span>2日目後</span>全体×2/3×(1−2/5)=全体×2/3×3/5=全体×6/15=全体×2/5</div>
+        <div class="step"><span>逆算</span>全体×2/5=24 → 全体=24×5/2=<strong>60</strong></div>
+        <div class="ans-why">割合が2回続く問題は「残るのは全体の何割か」を最初に計算してしまうのが速い！2日後に残るのは全体×2/3×3/5=全体×2/5。24Lが「全体の2/5に当たる」と気づけるかが鍵。全体を先に求めてから確認しよう。</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-3">問6 思考力</span></div>
+      <div class="prob-q">全体が 96m² の土地があります。<br>
+        全体の1/4を公園にし、残りの2/3を住宅地にしました。<br>
+        残った土地（農地）の面積は何m²ですか。
+      </div>
+      <button class="ans-btn" onclick="tog('a4-6')">答えを見る</button>
+      <div class="ans-box" id="a4-6">
+        <div class="ans-main">24m²</div>
+        <div class="step"><span>公園</span>96×1/4=<strong>24m²</strong></div>
+        <div class="step"><span>残り</span>96−24=<strong>72m²</strong></div>
+        <div class="step"><span>住宅地</span>72×2/3=<strong>48m²</strong></div>
+        <div class="step"><span>農地</span>72−48=<strong>24m²</strong></div>
+        <div class="ans-why">この問題も「残りの」が基準を変える合図。公園を引いた後の72m²を新しい全体として、住宅地を求める。最後に 24+48+24=96 と検算すると、全体に戻るので安心。</div>
+      </div>
+    </div>
+
+    <div class="bx bx-link">
+      「残りの〜」の考え方は、文章を順番通りに図や式へ直す力そのもの。中学でも同じ発想を使うが、今は「全体」「残り」「さらに残り」の基準を毎回書き換える練習を優先しよう。
+    </div>
+    <div class="self-check">この単元の達成度：
+      <label><input type="radio" name="sc4" value="ok"> できた</label>
+      <label><input type="radio" name="sc4" value="so"> もう少し</label>
+      <label><input type="radio" name="sc4" value="ng"> 難しかった</label>
+    </div>
+  </div>
+</div>
+
+<!-- ===== U5 倍数・約数 ===== -->
+<div class="unit-banner">
+  <span class="unit-num">単元 5</span>
+  <span class="unit-name">倍数・約数・最大公約数・最小公倍数</span>
+  <span class="unit-time">目安 15〜20分</span>
+</div>
+<div class="sec th-blue" id="u5">
+  <div class="sec-hd">
+    <h2>5. 倍数・約数・最大公約数・最小公倍数</h2>
+    <span class="badge-grade">小5</span>
+  </div>
+  <div class="sec-body">
+    <div class="bx bx-motiv">
+      「5/12 + 7/18 を通分しなさい」という問題で、12と18の最小公倍数を瞬時に出せない子は計算が遅くなる。中学数学の計算スピードは、この単元の理解で大きく変わる。最大公約数・最小公倍数を「考えながら求める」レベルから「反射的に出せる」レベルに上げよう。
+    </div>
+    <div class="bx bx-def">
+      <strong>約数</strong>：ある数をわり切れる整数（小数や分数を除いた、ふつうの数）　例）12の約数：1, 2, 3, 4, 6, 12<br>
+      <strong>倍数</strong>：ある数の整数倍　例）4の倍数：4, 8, 12, 16, …<br>
+      <strong>最大公約数</strong>：2つの数に共通する約数のうち、最も大きいもの<br>
+      <strong>最小公倍数</strong>：2つの数に共通する倍数のうち、最も小さいもの
+    </div>
+    <div class="bx bx-rule">
+      <strong>【小学校の正式な方法：連除法（縦割り算）】</strong><br>
+      2本の数を同じ数で同時に割り続ける。割り切れない方はそのまま下に書く。<br><br>
+      例：12と18の最大公約数・最小公倍数<br><br>
+      <span style="font-family:'Courier New',monospace;white-space:pre;font-size:13px">  2 ) 12  18
+  3 )  6   9
+       2   3   ← 互いに公約数なし → ここで止める</span><br><br>
+      最大公約数 = 割った数をかける = 2×3 = <strong>6</strong><br>
+      最小公倍数 = 割った数も余りも全部かける = 2×3×2×3 = <strong>36</strong><br><br>
+      ※ここでは小学校で使いやすい連除法で考える。割った数と下に残った数をどこまで使うかを区別しよう。
+    </div>
+    <div class="bx bx-warn">
+      この問題、「最大公約数と最小公倍数を逆に覚えている」子が本当に多い！<br>
+      <span class="red">✗ よくある勘違い：</span>「最大」だから大きい方の個数かける　→　これは最小公倍数の方法！<br>
+      <span class="grn">✅ 覚え方：</span>「最大公約数」= <strong>共通して出る数を小さい方の個数</strong>で。「最小公倍数」= <strong>全部の数を大きい方の個数</strong>で。
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-1">問1 基本</span></div>
+      <div class="prob-q">24と36の最大公約数と最小公倍数を求めなさい。</div>
+      <button class="ans-btn" onclick="tog('a5-1')">答えを見る</button>
+      <div class="ans-box" id="a5-1">
+        <div class="ans-main">最大公約数 12　最小公倍数 72</div>
+        <div class="step"><span>連除法</span>24と36は、まず12で同時に割れる。24÷12=2、36÷12=3。</div>
+        <div class="step"><span>最大公約数</span>同時に割れた一番大きな数が <strong>12</strong></div>
+        <div class="step"><span>最小公倍数</span>最大公約数12に、残った2と3をかける → 12×2×3=<strong>72</strong></div>
+        <div class="ans-why">最大公約数は「両方を同じ大きさで分けられる最大の数」、最小公倍数は「両方の倍数が初めて重なる数」。通分・約分の速さに直結する重要単元！</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-2">問2 標準</span></div>
+      <div class="prob-q">たて 72cm、横 90cm の長方形の紙を、余りが出ないよう最大の正方形に切り分けたい。<br>
+        1辺の長さと、正方形の枚数を求めなさい。
+      </div>
+      <button class="ans-btn" onclick="tog('a5-2')">答えを見る</button>
+      <div class="ans-box" id="a5-2">
+        <div class="ans-main">1辺 18cm、枚数 20枚</div>
+        <div class="step"><span>判断</span>「余りなく最大の正方形に切る」= 72と90の両方をわり切れる最大の数を探す → 最大公約数！</div>
+        <div class="step"><span>連除法</span>72と90は18で同時に割れる。72÷18=4、90÷18=5。</div>
+        <div class="step"><span>最大公約数</span>これ以上大きい同じ長さでは両方を割り切れないので、1辺は <strong>18cm</strong></div>
+        <div class="step"><span>枚数</span>(72÷18)×(90÷18) = 4×5 = <strong>20枚</strong></div>
+        <div class="ans-why">「最大」「余りなく切る」「ちょうどよく分ける」という言葉が見えたら最大公約数の合図。問題文の「最大」という字を見た瞬間に反応しよう！</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-2">問3 参考：中学接続</span></div>
+      <div class="prob-q">3でも5でも割り切れる、100以下の整数（小数や分数を除いた、ふつうの数）はいくつありますか。</div>
+      <button class="ans-btn" onclick="tog('a5-3')">答えを見る</button>
+      <div class="ans-box" id="a5-3">
+        <div class="ans-main">6個</div>
+        <div class="step"><span>判断</span>「3でも5でも割り切れる」= 3と5の公倍数 → 最小公倍数を周期として数える！</div>
+        <div class="step"><span>最小公倍数</span>3の倍数を書いて、5でも割れる最初の数を探す → 3,6,9,12,<strong>15</strong></div>
+        <div class="step"><span>列挙</span>15, 30, 45, 60, 75, 90 → <strong>6個</strong>（105 は100超え → 入らない）</div>
+        <div class="ans-why">「AでもBでも」という問題は最小公倍数が鍵。「同時に」「重なる」「両方当てはまる」という場面でも同じ発想が使える。</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-3">問4 思考力</span></div>
+      <div class="prob-q">A、B、Cの3つのランプがあります。Aは6秒おき、Bは8秒おき、Cは10秒おきに点滅します。<br>
+        最初に同時に点滅してから、次に3つが同時に点滅するのは何秒後か。
+      </div>
+      <button class="ans-btn" onclick="tog('a5-4')">答えを見る</button>
+      <div class="ans-box" id="a5-4">
+        <div class="ans-main">120秒後</div>
+        <div class="step"><span>判断</span>「3つが同時に点滅する」= 6・8・10の共通の倍数の中で一番小さいもの → 最小公倍数！</div>
+        <div class="step"><span>倍数確認</span>6と8の最小公倍数は24。24の倍数で10でも割れる最初の数を探す。</div>
+        <div class="step"><span>最小公倍数</span>24, 48, 72, 96, <strong>120</strong> → 120は10でも割れる</div>
+        <div class="ans-why">ランプ・バス・チャイム・当番など「周期がそろう問題」は最小公倍数の出番。「次に何かが重なるのはいつか」という問題は、全部この考え方で解ける！</div>
+      </div>
+    </div>
+
+    <div class="bx bx-link">
+      今ここで最大公約数・最小公倍数を素早く出せるようにしておくと、中学数学の計算スピードが劇的に上がる！たとえば 5/12 + 7/18 では 12と18の最小公倍数36がすぐ出せるかどうかが計算時間の差になる。まずは「どちらもわり切れる最大の数 = 最大公約数」「どちらも含む最小の倍数 = 最小公倍数」という感覚を使いこなせるレベルにしよう！
+    </div>
+    <div class="self-check">この単元の達成度：
+      <label><input type="radio" name="sc5" value="ok"> できた</label>
+      <label><input type="radio" name="sc5" value="so"> もう少し</label>
+      <label><input type="radio" name="sc5" value="ng"> 難しかった</label>
+    </div>
+  </div>
+</div>
+
+<!-- ===== U6 分数基礎・通分 ===== -->
+<div class="unit-banner">
+  <span class="unit-num">単元 6</span>
+  <span class="unit-name">分数の基礎・通分・約分</span>
+  <span class="unit-time">目安 15〜20分</span>
+</div>
+<div class="sec th-blue" id="u6">
+  <div class="sec-hd">
+    <h2>6. 分数の基礎・通分・約分</h2>
+    <span class="badge-grade">小4〜5</span>
+  </div>
+  <div class="sec-body">
+    <div class="bx bx-def">
+      <strong>約分</strong>：分子と分母を同じ数で割って、シンプルな形に直すこと　12/18 → 最大公約数6で割る → 2/3<br>
+      <strong>通分</strong>：複数の分数の分母をそろえること（最小公倍数を使う）<br>
+      1/4 と 1/6 → 4と6の最小公倍数は12 → 3/12 と 2/12
+    </div>
+    <div class="bx bx-warn">
+      約分するとき「2で割って、またもう一度2で割って…」と繰り返す子が多い。それでも答えは出るが、時間がかかる！<br>
+      <span class="grn">✅ 速い方法：</span>最大公約数を一発で見つけて一度で割り切る。「何度も割る」→「一発で割る」に変えよう。
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-1">問1 基本</span></div>
+      <div class="prob-q">次の分数を約分しなさい。<br>
+        (1) <strong>24/36</strong>　(2) <strong>45/60</strong>　(3) <strong>72/90</strong>
+      </div>
+      <button class="ans-btn" onclick="tog('a6-1')">答えを見る</button>
+      <div class="ans-box" id="a6-1">
+        <div class="ans-main">(1) 2/3　(2) 3/4　(3) 4/5</div>
+        <div class="step"><span>判断</span>分子と分母の最大公約数を見つけて、一度で割り切る！</div>
+        <div class="step"><span>解説(1)</span>24と36の最大公約数は12 → 24÷12=2、36÷12=3 → <strong>2/3</strong></div>
+        <div class="step"><span>解説(2)</span>45と60の最大公約数は15 → 45÷15=3、60÷15=4 → <strong>3/4</strong></div>
+        <div class="step"><span>解説(3)</span>72と90の最大公約数は18 → 72÷18=4、90÷18=5 → <strong>4/5</strong></div>
+        <div class="ans-why">「まだ割れる気がする」と思ったら、最大公約数を使いきれていないサイン。約分した結果の分子と分母を見て、共通因数がないか確認しよう。</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-1">問2 基本</span></div>
+      <div class="prob-q">次の2つの分数を通分しなさい。<br>
+        (1) <strong>1/4 と 5/6</strong>　(2) <strong>3/8 と 7/12</strong>　(3) <strong>2/9 と 5/6</strong>
+      </div>
+      <button class="ans-btn" onclick="tog('a6-2')">答えを見る</button>
+      <div class="ans-box" id="a6-2">
+        <div class="ans-main">(1) 3/12 と 10/12　(2) 9/24 と 14/24　(3) 4/18 と 15/18</div>
+        <div class="step"><span>判断</span>通分は「分母をそろえること」。そろえる分母は、2つの分母の最小公倍数！</div>
+        <div class="step"><span>解説(1)</span>4と6の最小公倍数は12 → 1/4=3/12、5/6=10/12</div>
+        <div class="step"><span>解説(2)</span>8と12の最小公倍数は24 → 3/8=9/24、7/12=14/24</div>
+        <div class="step"><span>解説(3)</span>9と6の最小公倍数は18 → 2/9=4/18、5/6=15/18</div>
+        <div class="ans-why">「どの数が分母になるのか」を先に決めてから、その数になるように分子・分母に同じ数をかける。通分は「比べられる形にする」作業で、足し算・引き算の前には絶対必要！</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-2">問3 標準</span></div>
+      <div class="prob-q">5/4 + 7/10 − 1/5 を計算しなさい。<br>
+        （まずは小学校範囲の正の分数で通分を固める）</div>
+      <button class="ans-btn" onclick="tog('a6-3')">答えを見る</button>
+      <div class="ans-box" id="a6-3">
+        <div class="ans-main">7/4（=1と3/4）</div>
+        <div class="step"><span>判断</span>分母が4、10、5でバラバラ。最小公倍数を求めてから通分する。</div>
+        <div class="step"><span>最小公倍数</span>4、10、5の最小公倍数 → 20</div>
+        <div class="step"><span>変換</span>5/4=25/20、7/10=14/20、1/5=4/20</div>
+        <div class="step"><span>計算</span>(25+14−4)/20 = <span class="red">35/20</span> = <strong>7/4</strong></div>
+        <div class="ans-why">分数の加減は、分母をそろえてから分子を計算する。先に分母だけを足したり引いたりしない。最後に 35/20 を5で約分して 7/4 にするところまで忘れないようにしよう。</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-3">問4 思考力</span></div>
+      <div class="prob-q">次の□に入る整数（小数や分数を除いた、ふつうの数）をそれぞれ求めなさい。<br>
+        (1) <strong>□/24 = 5/12</strong>　(2) <strong>10/24 = 5/□</strong>
+      </div>
+      <button class="ans-btn" onclick="tog('a6-4')">答えを見る</button>
+      <div class="ans-box" id="a6-4">
+        <div class="ans-main">(1) 10　(2) 12</div>
+        <div class="step"><span>判断</span>等しい分数は、分母・分子に同じ数をかけても値が変わらないという性質を使う。</div>
+        <div class="step"><span>解説(1)</span>5/12 の分母12を24にするには2倍すればいい → 分子も2倍 → 5×2=<strong>10</strong></div>
+        <div class="step"><span>解説(2)</span>10/24 の分子・分母を2で割ると 5/12 → だから 5/□ の □ は <strong>12</strong></div>
+        <div class="ans-why">分数の「等号」は「同じ大きさ」という意味。分母が変わるなら分子も同じ倍率で変えないと大きさが変わる。かけるときも割るときも、分子と分母を同じように動かすのがポイント。</div>
+      </div>
+    </div>
+
+    <div class="bx bx-link">
+      分数計算は、通分の速度と約分の正確さで差がつく。たとえば 5/12+7/18 の通分で12と18の最小公倍数36がすぐ出せると、計算が速くて確実になる。最大公約数・最小公倍数を「使って慣れる」段階に入ろう！
+    </div>
+    <div class="self-check">この単元の達成度：
+      <label><input type="radio" name="sc6" value="ok"> できた</label>
+      <label><input type="radio" name="sc6" value="so"> もう少し</label>
+      <label><input type="radio" name="sc6" value="ng"> 難しかった</label>
+    </div>
+  </div>
+</div>
+
+<!-- ===== U7 分数の加減 ===== -->
+<div class="unit-banner">
+  <span class="unit-num">単元 7</span>
+  <span class="unit-name">分数の加減</span>
+  <span class="unit-time">目安 15〜20分</span>
+</div>
+<div class="sec th-blue" id="u7">
+  <div class="sec-hd">
+    <h2>7. 分数の加減</h2>
+    <span class="badge-grade">小4〜5</span>
+  </div>
+  <div class="sec-body">
+    <div class="bx bx-rule">
+      同分母：分子だけ計算　1/5 + 2/5 = 3/5<br>
+      異分母：通分してから計算　1/4 + 1/3 = 3/12 + 4/12 = 7/12<br>
+      帯分数：整数部と分数部を分けて計算（または仮分数に変換）
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-1">問1 基本</span></div>
+      <div class="prob-q">(1) <strong>3/7 + 2/7</strong>　(2) <strong>5/8 − 3/8</strong>　(3) <strong>1/3 + 1/4</strong>　(4) <strong>5/6 − 3/4</strong></div>
+      <button class="ans-btn" onclick="tog('a7-1')">答えを見る</button>
+      <div class="ans-box" id="a7-1">
+        <div class="ans-main">(1) 5/7　(2) 1/4　(3) 7/12　(4) 1/12</div>
+        <div class="step"><span>同分母</span>(1)(2)は分母が同じなので分子だけ計算する。</div>
+        <div class="step"><span>異分母</span>(3)(4)は分母が違うので通分してから計算する。</div>
+        <div class="step"><span>解説(4)</span>6と4の最小公倍数は12 → 10/12−9/12=1/12</div>
+        <div class="ans-why">「1/5 + 2/5 = 3/10 じゃないの？」と足してしまう子が意外に多い！分母は「ピザを何等分に切るか」という切り方で、足し引きしても切り方は変わらない。同じ切り方（分母）でそろえてから、ピザの枚数（分子）を計算する。この「分母は切り方」という感覚が分数計算の基礎！</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-2">問2 標準</span></div>
+      <div class="prob-q">(1) <strong>2と1/3 + 1と3/4</strong>　(2) <strong>3と1/6 − 1と5/8</strong></div>
+      <button class="ans-btn" onclick="tog('a7-2')">答えを見る</button>
+      <div class="ans-box" id="a7-2">
+        <div class="ans-main">(1) 4と1/12　(2) 1と13/24</div>
+        <div class="step"><span>判断</span>帯分数は、整数部分と分数部分を分けるか、仮分数に直して処理する。</div>
+        <div class="step"><span>解説(1)</span>整数：2+1=3、分数：1/3+3/4=4/12+9/12=13/12=1と1/12 → 合計 <strong>4と1/12</strong></div>
+        <div class="step"><span>解説(2)</span>3と1/6 = 2と7/6 にして → 2と7/6−1と5/8 → 整数1、分数 7/6−5/8=28/24−15/24=13/24 → <strong>1と13/24</strong></div>
+        <div class="ans-why">帯分数の引き算で「引けない！」と困ったら、整数から1を分数に変換して借りる。3と1/6 を 2と7/6 に直すのは、小数の 3.1-1.5 で「3から1借りて2.11-1.5」とやる繰り下がりと同じ仕組み。「借りる」感覚は小学校算数から中学まで使い続けるから、今ここでしっかり練習しよう！</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-2">問3 標準</span></div>
+      <div class="prob-q"><strong>2/9 + 16/9 × 3/8</strong>　（演算順序も確認）</div>
+      <button class="ans-btn" onclick="tog('a7-3')">答えを見る</button>
+      <div class="ans-box" id="a7-3">
+        <div class="ans-main">8/9</div>
+        <div class="step"><span>判断</span>足し算よりかけ算が先。先に 16/9×3/8 を処理する。</div>
+        <div class="step"><span>手順</span>かけ算先：16/9×3/8=48/72=2/3</div>
+        <div class="step"><span>たし算</span>2/9+2/3=2/9+6/9=<strong>8/9</strong></div>
+        <div class="ans-why">演算順序と通分が同時に問われる実力問題！「先に×を処理してから通分」という2ステップを落ち着いてこなせる子は計算力が高い。途中で「先に通分したくなる誘惑」に勝てるかがポイント。中学の混合計算でも全く同じ判断が求められる！</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-3">問4 思考力</span></div>
+      <div class="prob-q">ある数に 5/6 を足すと 2と1/3 になった。ある数を求めなさい。</div>
+      <button class="ans-btn" onclick="tog('a7-4')">答えを見る</button>
+      <div class="ans-box" id="a7-4">
+        <div class="ans-main">3/2（=1.5）</div>
+        <div class="step"><span>判断</span>「ある数 + 5/6 = 2と1/3」なので、ある数は 2と1/3 から 5/6 を引く。</div>
+        <div class="step"><span>計算</span>2と1/3−5/6=7/3−5/6=14/6−5/6=<strong>9/6=3/2</strong></div>
+        <div class="ans-why">「ある数に5/6を足したら2と1/3になった」ので、足した分を戻すために 5/6 を引く。逆算は、最後にした操作を反対に戻すだけ。式に難しい名前を付けず、まず日本語の流れをそのまま反対向きにたどろう。</div>
+      </div>
+    </div>
+    <div class="self-check">この単元の達成度：
+      <label><input type="radio" name="sc7" value="ok"> できた</label>
+      <label><input type="radio" name="sc7" value="so"> もう少し</label>
+      <label><input type="radio" name="sc7" value="ng"> 難しかった</label>
+    </div>
+  </div>
+</div>
+
+<!-- ===== U8 分数の乗除 ===== -->
+<div class="unit-banner">
+  <span class="unit-num">単元 8</span>
+  <span class="unit-name">分数の乗除</span>
+  <span class="unit-time">目安 15〜20分</span>
+</div>
+<div class="sec th-blue" id="u8">
+  <div class="sec-hd">
+    <h2>8. 分数の乗除</h2>
+    <span class="badge-grade">小6</span>
+  </div>
+  <div class="sec-body">
+    <div class="bx bx-rule">
+      <strong>乗算</strong>：分子どうし、分母どうしをかける　2/3 × 4/5 = 8/15<br>
+      <strong>除算</strong>：割る数の逆数をかける　2/3 ÷ 4/5 = 2/3 × 5/4 = 10/12 = 5/6
+    </div>
+    <div class="bx bx-warn">
+      よくある間違い：3/4 ÷ 2 → 3/4 × 2 = 3/2 としてしまう<br>
+      <span class="grn">✅ 正しくは：</span>3/4 ÷ 2 = 3/4 × 1/2 = 3/8
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-1">問1 基本</span></div>
+      <div class="prob-q">(1) <strong>3/4 × 8/9</strong>　(2) <strong>5/6 ÷ 5/12</strong>　(3) <strong>7/8 ÷ 14</strong></div>
+      <button class="ans-btn" onclick="tog('a8-1')">答えを見る</button>
+      <div class="ans-box" id="a8-1">
+        <div class="ans-main">(1) 2/3　(2) 2　(3) 1/16</div>
+        <div class="step"><span>判断</span>かけ算は分子×分子・分母×分母。割り算は逆数にしてかける。</div>
+        <div class="step"><span>解説(1)</span>3/4×8/9=24/36=<strong>2/3</strong>（約分：÷12）</div>
+        <div class="step"><span>解説(2)</span>5/6÷5/12=5/6×12/5=60/30=<strong>2</strong></div>
+        <div class="step"><span>解説(3)</span>7/8×1/14=7/112=<strong>1/16</strong></div>
+        <div class="ans-why">「÷14」を「×14」にしてしまう子がとても多い！なぜ割り算を「逆数をかける」に変えていいのか？ 例えば「÷2」は「2で割る」= 「半分にする」= 「×(1/2)」と同じこと。「÷14」は「14で割る」= 「×(1/14)」と同じ。割る数の「上下をひっくり返した数（逆数）」をかけると、同じ答えが出る仕組みになっている。分数でも整数でも、この「逆数をかける」に変換するのが分数のわり算の基本！</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-2">問2 標準</span></div>
+      <div class="prob-q">2と1/3 ÷ 1と3/4 を計算しなさい。</div>
+      <button class="ans-btn" onclick="tog('a8-2')">答えを見る</button>
+      <div class="ans-box" id="a8-2">
+        <div class="ans-main">4/3（=1と1/3）</div>
+        <div class="step"><span>判断</span>帯分数のまま割り算しない。先に仮分数にする。</div>
+        <div class="step"><span>手順</span>2と1/3=7/3、1と3/4=7/4。7/3÷7/4=7/3×4/7=<strong>4/3</strong></div>
+        <div class="ans-why">帯分数を仮分数に直してから計算するのが鉄則。「2と1/3÷1と3/4のまま計算できるかな…」と試みてしまいやすいが、帯分数の乗除は必ず仮分数変換から入ること。分子どうし、分母どうしをかける前に、約分できる部分をどんどん消す（たすき掛けの約分）と計算が速くなる！</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-2">問3 標準</span></div>
+      <div class="prob-q">面積が 3/4 m² の長方形の縦が 3/8 m のとき、横の長さを求めなさい。</div>
+      <button class="ans-btn" onclick="tog('a8-3')">答えを見る</button>
+      <div class="ans-box" id="a8-3">
+        <div class="ans-main">2 m</div>
+        <div class="step"><span>判断</span>長方形の面積=縦×横。横を求めるので、横=面積÷縦。</div>
+        <div class="step"><span>計算</span>3/4÷3/8=3/4×8/3=24/12=<strong>2</strong></div>
+        <div class="ans-why">長方形の面積は「縦×横」。横を知りたいときは、面積を縦で割ればよい。「何を求める問題か」を先に決めると、使う式を反対向きに直せる。</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-3">問4 思考力</span></div>
+      <div class="prob-q">ある数を 3/5 で割るところを、間違えて 3/5 をかけてしまったら答えが 9/25 になった。<br>
+        正しい答えを求めなさい。
+      </div>
+      <button class="ans-btn" onclick="tog('a8-4')">答えを見る</button>
+      <div class="ans-box" id="a8-4">
+        <div class="ans-main">1</div>
+        <div class="step"><span>判断</span>まず「間違えた計算」から、もとの数を戻す。</div>
+        <div class="step"><span>ある数</span>ある数×3/5=9/25 なので、9/25÷(3/5)=9/25×5/3=3/5</div>
+        <div class="step"><span>正しい計算</span>本当は 3/5 で割るので、3/5÷(3/5)=<strong>1</strong></div>
+        <div class="ans-why">この問題は「間違えた計算から、もとの数に戻す」→「正しい計算をし直す」の2段階。焦って最初から正しい計算をしようとせず、まず間違えた結果 9/25 がどう作られたかを逆にたどる。</div>
+      </div>
+    </div>
+
+    <div class="bx bx-link">
+      分数の乗除は、この先の計算でも何度も使う土台。特に「割るときは逆数をかける」「帯分数は仮分数に直す」「約分してからかける」の3つを確実にしよう。
+    </div>
+    <div class="self-check">この単元の達成度：
+      <label><input type="radio" name="sc8" value="ok"> できた</label>
+      <label><input type="radio" name="sc8" value="so"> もう少し</label>
+      <label><input type="radio" name="sc8" value="ng"> 難しかった</label>
+    </div>
+  </div>
+</div>
+
+<!-- ===== U9 割合基礎 ===== -->
+<div class="unit-banner">
+  <span class="unit-num">単元 9</span>
+  <span class="unit-name">割合の基礎（百分率・歩合）</span>
+  <span class="unit-time">目安 15〜20分</span>
+</div>
+<div class="sec th-grn" id="u9">
+  <div class="sec-hd">
+    <h2>9. 割合の基礎（百分率・歩合）</h2>
+    <span class="badge-grade">小5〜6</span>
+  </div>
+  <div class="sec-body">
+    <div class="bx bx-rule">
+      割合（小数）↔ 百分率(%) ↔ 歩合（割分厘）<br>
+      0.35 = 35% = 3割5分<br>
+      <br>
+      比べる量 = もとにする量 × 割合<br>
+      割合 = 比べる量 ÷ もとにする量<br>
+      もとにする量 = 比べる量 ÷ 割合
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-1">問1 基本</span></div>
+      <div class="prob-q">次を小数・百分率・歩合に変換しなさい。<br>
+        (1) 0.72　(2) 48%　(3) 2割5分
+      </div>
+      <button class="ans-btn" onclick="tog('a9-1')">答えを見る</button>
+      <div class="ans-box" id="a9-1">
+        <div class="ans-main">(1) 72%=7割2分　(2) 0.48=4割8分　(3) 0.25=25%</div>
+        <div class="step"><span>判断</span>小数を百分率にするには100倍して % を付ける。百分率を小数に戻すには100で割る。</div>
+        <div class="step"><span>解説(1)</span>0.72×100=72 → 72%。1割=0.1なので 7割2分。</div>
+        <div class="step"><span>解説(2)</span>48% = 48÷100 = 0.48。0.4=4割、0.08=8分。</div>
+        <div class="step"><span>解説(3)</span>2割5分 = 0.25。0.25×100=<strong>25%</strong></div>
+        <div class="ans-why">割合の3表記（小数・%・割分）は「同じ値を違う言葉で表しただけ」という感覚が大事。試験で「35%をかけなさい」と言われたら、%のまま計算しない → 0.35に直してかけるが正しい手順。「%のままかければいいじゃん」という思い込みが失点につながる。変換を即答できるまで繰り返そう！</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-2">問2 標準</span></div>
+      <div class="prob-q">あるクラス 40人の 35% が女子です。女子は何人ですか。</div>
+      <button class="ans-btn" onclick="tog('a9-2')">答えを見る</button>
+      <div class="ans-box" id="a9-2">
+        <div class="ans-main">14人</div>
+        <div class="step"><span>判断</span>女子は「40人の35%」。比べる量 = もとにする量 × 割合。</div>
+        <div class="step"><span>計算</span>35%=0.35 → 40×0.35=<strong>14</strong></div>
+        <div class="ans-why">「40人の35%」を「40×35=1400」としてしまう誤答が多い！%のままかけてはいけない。必ず小数0.35か分数7/20に直してからかける。この「単位の変換をしてから計算」という習慣は、理科の計算でも中学数学の文章問題でも一生役に立つ！</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-2">問3 標準</span></div>
+      <div class="prob-q">定価 2,500円の商品が 2割引きで売られています。売値はいくらですか。</div>
+      <button class="ans-btn" onclick="tog('a9-3')">答えを見る</button>
+      <div class="ans-box" id="a9-3">
+        <div class="ans-main">2,000円</div>
+        <div class="step"><span>判断</span>2割引きは、値段が2割になる意味ではない。残るのは 1−0.2=0.8。</div>
+        <div class="step"><span>計算</span>2500×0.8=<strong>2000</strong></div>
+        <div class="ans-why">「2割引き = 2割になる値段」と読んでしまう子が続出！「引き」は「引いた後の残り」。2割引きなら 1−0.2=0.8 が残る割合。「割引 = 残った割合をかける」とセットで覚えよう。日常生活でも必ず使う、実用性トップクラスの割合問題！</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-3">問4 思考力</span></div>
+      <div class="prob-q">ある数の 40% が 60 のとき、ある数の 75% はいくつか。</div>
+      <button class="ans-btn" onclick="tog('a9-4')">答えを見る</button>
+      <div class="ans-box" id="a9-4">
+        <div class="ans-main">112.5</div>
+        <div class="step"><span>判断</span>60は元の数そのものではなく、元の数の40%。まず元の数へ戻す。</div>
+        <div class="step"><span>元の数</span>40%=0.4。60÷0.4=<strong>150</strong></div>
+        <div class="step"><span>75%</span>75%=0.75。150×0.75=<strong>112.5</strong></div>
+        <div class="ans-why">「60が元の数の40%」は、元の数の一部だけが分かっている状態。だから先に元の数へ戻す。割合の逆算では「比べる量 ÷ 割合 = もとにする量」を使う、と問題文の横にメモしてから計算すると迷いにくい。</div>
+      </div>
+    </div>
+    <div class="self-check">この単元の達成度：
+      <label><input type="radio" name="sc9" value="ok"> できた</label>
+      <label><input type="radio" name="sc9" value="so"> もう少し</label>
+      <label><input type="radio" name="sc9" value="ng"> 難しかった</label>
+    </div>
+  </div>
+</div>
+
+<!-- ===== U10 比 ===== -->
+<div class="unit-banner">
+  <span class="unit-num">単元 10</span>
+  <span class="unit-name">比</span>
+  <span class="unit-time">目安 15〜20分</span>
+</div>
+<div class="sec th-grn" id="u10">
+  <div class="sec-hd">
+    <h2>10. 比</h2>
+    <span class="badge-grade">小6</span>
+  </div>
+  <div class="sec-body">
+    <div class="bx bx-rule">
+      比を簡単にする = 両方を同じ数で割る<br>
+      等しい比：3:5 = 6:10 のように、両方を同じ倍率で大きくしても小さくしても同じ比<br>
+      比の利用：全体を a+b に分けて、それぞれの量を求める
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-1">問1 基本</span></div>
+      <div class="prob-q">次の比を簡単にしなさい。<br>
+        (1) <strong>12:18</strong>　(2) <strong>0.4:0.6</strong>　(3) <strong>2/3:3/4</strong>
+      </div>
+      <button class="ans-btn" onclick="tog('a10-1')">答えを見る</button>
+      <div class="ans-box" id="a10-1">
+        <div class="ans-main">(1) 2:3　(2) 2:3　(3) 8:9</div>
+        <div class="step"><span>解説(1)</span>12:18 はどちらも6で割れる → 2:3</div>
+        <div class="step"><span>解説(2)</span>0.4:0.6 は10倍して 4:6、さらに2で割って 2:3</div>
+        <div class="step"><span>解説(3)</span>2/3:3/4 は分母を消すために12倍 → 8:9</div>
+        <div class="ans-why">比を簡単にするときのコツは、どちらの数も同じ数で割ること。小数や分数の比は、まず整数の比に直してから簡単にする。「同じ倍率で動かす」という考えは、分数の約分と同じ。</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-2">問2 標準</span></div>
+      <div class="prob-q">1200円を姉と妹で 5:3 に分けると、それぞれいくらですか。</div>
+      <button class="ans-btn" onclick="tog('a10-2')">答えを見る</button>
+      <div class="ans-box" id="a10-2">
+        <div class="ans-main">姉750円、妹450円</div>
+        <div class="step"><span>判断</span>5:3 は全体を 5+3=8 等分するという意味。</div>
+        <div class="step"><span>1単位</span>1200÷8=<strong>150円</strong></div>
+        <div class="step"><span>配分</span>姉は150×5=<strong>750円</strong>、妹は150×3=<strong>450円</strong></div>
+        <div class="ans-why">比の配分問題は「全体を比の和で割って1単位を求める → 各部分に比の数をかける」という3ステップ。最後に750+450=1200と検算する習慣が大切！</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-2">問3 標準</span></div>
+      <div class="prob-q">3:□ = 12:20 の □ に入る数を求めなさい。</div>
+      <button class="ans-btn" onclick="tog('a10-3')">答えを見る</button>
+      <div class="ans-box" id="a10-3">
+        <div class="ans-main">5</div>
+        <div class="step"><span>判断</span>12:20 を簡単にすると、両方を4で割って 3:5。</div>
+        <div class="step"><span>計算</span>3:□ が 3:5 と同じ比になるので、□=<strong>5</strong></div>
+        <div class="ans-why">等しい比は、同じ倍率で大きくしたり小さくしたりできる。今回は 12:20 を簡単にして 3:5 に直すと、□がすぐ見える。</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-3">問4 思考力</span></div>
+      <div class="prob-q">A:B=3:4、B:C=5:6 のとき、A:B:C を整数の比で表しなさい。</div>
+      <button class="ans-btn" onclick="tog('a10-4')">答えを見る</button>
+      <div class="ans-box" id="a10-4">
+        <div class="ans-main">15:20:24</div>
+        <div class="step"><span>判断</span>2つの比に共通して出てくる B の数をそろえる。</div>
+        <div class="step"><span>Bをそろえる</span>A:B=3:4 の B は4、B:C=5:6 の B は5。4と5の最小公倍数は20。</div>
+        <div class="step"><span>変形</span>A:B=3:4=15:20、B:C=5:6=20:24</div>
+        <div class="step"><span>結論</span>A:B:C=<strong>15:20:24</strong></div>
+        <div class="ans-why">「2つの比をつなげて3つの比にする」問題は差がつく！Bを共通の数にそろえる（4と5の最小公倍数 = 20）という発想は、分数の通分とまったく同じ。共通して出てくる量をそろえるのがコツ。</div>
+      </div>
+    </div>
+
+    <div class="bx bx-link">
+      比は、割合・縮尺・拡大図・速さの問題にもつながる便利な道具。まずは「同じ数をかける・同じ数で割る」「全体を比の合計で分ける」を確実にしよう。
+    </div>
+    <div class="self-check">この単元の達成度：
+      <label><input type="radio" name="sc10" value="ok"> できた</label>
+      <label><input type="radio" name="sc10" value="so"> もう少し</label>
+      <label><input type="radio" name="sc10" value="ng"> 難しかった</label>
+    </div>
+  </div>
+</div>
+
+<!-- ===== U11 速さ ===== -->
+<div class="unit-banner">
+  <span class="unit-num">単元 11</span>
+  <span class="unit-name">速さ</span>
+  <span class="unit-time">目安 20〜25分</span>
+</div>
+<div class="sec th-prp" id="u11">
+  <div class="sec-hd">
+    <h2>11. 速さ</h2>
+    <span class="badge-grade">小6</span>
+  </div>
+  <div class="sec-body">
+    <div class="bx bx-motiv">
+      速さは、中学の文章題で一気に差がつく単元。公式を覚えるだけだと、時間の単位が分と時間で混ざった瞬間に崩れる。小学校のうちに「道のり・速さ・時間」を図や表で整理し、先に単位をそろえてから計算する習慣を作っておくと、中学の文章題でも迷いにくい。
+    </div>
+    <div class="bx bx-rule">
+      <strong>速さ = 道のり ÷ 時間</strong><br>
+      道のり = 速さ × 時間<br>
+      時間 = 道のり ÷ 速さ<br>
+      <br>
+      単位変換：60m/分 = 1m/秒 = 3.6km/時
+    </div>
+    <div class="bx bx-warn">
+      今回のテスト2(2)「往復問題」は正解！この形を覚えておこう。<br>
+      同じ道のりを往復するとき、往復の平均速度は「行きと帰りの速さを足して2で割る」ではない。<br>
+      正しくは、<strong>合計道のり ÷ 合計時間</strong>。まず行きと帰りを別々に考える。
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-1">問1 基本</span></div>
+      <div class="prob-q">時速 60km で 2時間30分走ったときの道のりを求めなさい。</div>
+      <button class="ans-btn" onclick="tog('a11-1')">答えを見る</button>
+      <div class="ans-box" id="a11-1">
+        <div class="ans-main">150km</div>
+        <div class="step"><span>判断</span>「道のり = 速さ × 時間」。まず時間を時間の単位に統一する。</div>
+        <div class="step"><span>単位統一</span>2時間30分 = 2.5時間（30分 = 0.5時間）</div>
+        <div class="step"><span>計算</span>60 × 2.5 = <strong>150km</strong></div>
+        <div class="ans-why">速さの問題で最初にすることは「単位の統一」。「時速」と「分」が混ざったまま計算すると答えが全然違う。「時速□km × □時間」で道のりが出るよう、時間を時間単位に直すのが鉄則！</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-2">問2 標準（往復問題）</span></div>
+      <div class="prob-q">家から駅まで 1820m。行きは分速65m、帰りは分速70m。<br>
+        往復にかかる時間は合計何分か。
+      </div>
+      <button class="ans-btn" onclick="tog('a11-2')">答えを見る</button>
+      <div class="ans-box" id="a11-2">
+        <div class="ans-main">54分</div>
+        <div class="step"><span>判断</span>「合計時間 = 行きの時間 + 帰りの時間」。それぞれ「時間 = 道のり ÷ 速さ」で求める。</div>
+        <div class="step"><span>行き</span>1820 ÷ 65 = 28分</div>
+        <div class="step"><span>帰り</span>1820 ÷ 70 = 26分</div>
+        <div class="step"><span>合計</span>28 + 26 = <strong>54分</strong></div>
+        <div class="ans-why">往復の時間は「行き + 帰り」で合計する。「往復の平均速度 = (65+70)÷2 = 67.5m/分」として「1820×2÷67.5」で求めようとすると間違い！平均速度の公式は合計道のり÷合計時間。でも今回は聞かれているのが「合計時間」なので、単純に足すだけでよい。</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-2">問3 標準</span></div>
+      <div class="prob-q">AはBより 300m 先からスタートします。二人が同じ方向に歩き、<br>
+        Aは分速50m、Bは分速80m。BがAに追いつくのは何分後ですか。
+      </div>
+      <button class="ans-btn" onclick="tog('a11-3')">答えを見る</button>
+      <div class="ans-box" id="a11-3">
+        <div class="ans-main">10分後</div>
+        <div class="step"><span>判断</span>同じ方向に進む「追いつき問題」。Bが毎分何mずつAとの距離を縮めるか = 速さの差。</div>
+        <div class="step"><span>速度差</span>80 − 50 = 30m/分（毎分30mずつ近づく）</div>
+        <div class="step"><span>時間</span>300 ÷ 30 = <strong>10分後</strong></div>
+        <div class="ans-why">追いつき問題の鍵は「2人の速さの差が、差を縮める速さになる」こと。同じ方向なら差、反対方向なら和。この判断を問題文を読んだ直後にできるようにしよう。</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-3">問4 思考力</span></div>
+      <div class="prob-q">池のまわり（1周 2.4km）をAは12分、Bは16分で一周する。<br>
+        同時・同じ場所から反対方向に出発すると、何分後に出会うか。
+      </div>
+      <button class="ans-btn" onclick="tog('a11-4')">答えを見る</button>
+      <div class="ans-box" id="a11-4">
+        <div class="ans-main">48/7分後（約6分51秒後）</div>
+        <div class="step"><span>判断</span>反対方向に進むので、2人が近づく速さは Aの速さ+Bの速さ。</div>
+        <div class="step"><span>Aの速さ</span>2.4km=2400m。Aは 2400÷12=<strong>200m/分</strong></div>
+        <div class="step"><span>Bの速さ</span>Bは 2400÷16=<strong>150m/分</strong></div>
+        <div class="step"><span>時間</span>1周分2400mを、毎分350mで縮める → 2400÷350=48/7分 ≒ <strong>6分51秒</strong></div>
+        <div class="step"><span>分・秒の確認</span>48÷7=6余り6 → 6分と6/7分。6/7分×60秒=約51.4秒 ≒ <strong>51秒</strong> → 6分51秒</div>
+        <div class="ans-why">速さの問題のルール：同じ方向に進む = 速さの差で縮める。反対方向に進む = 速さの和で縮める。この判断を問題文を読んだ直後にできるかが速さ問題の鍵！今ここで「同方向→差、反対→和」を体に染み込ませよう。なお、答えが分数（48/7）になる問題は小学校の入試レベルで出てくる形。分数のまま置いておいて最後に小数・秒に直す手順も慣れておこう。</div>
+      </div>
+    </div>
+    <div class="self-check">この単元の達成度：
+      <label><input type="radio" name="sc11" value="ok"> できた</label>
+      <label><input type="radio" name="sc11" value="so"> もう少し</label>
+      <label><input type="radio" name="sc11" value="ng"> 難しかった</label>
+    </div>
+  </div>
+</div>
+
+<!-- ===== U12 面積 ===== -->
+<div class="unit-banner">
+  <span class="unit-num">単元 12</span>
+  <span class="unit-name">面積（平面図形）</span>
+  <span class="unit-time">目安 20〜25分</span>
+</div>
+<div class="sec th-teal" id="u12">
+  <div class="sec-hd">
+    <h2>12. 面積（平面図形）</h2>
+    <span class="badge-grade">小4〜5</span>
+  </div>
+  <div class="sec-body">
+    <div class="bx bx-rule">
+      三角形：底辺×高さ÷2<br>
+      平行四辺形：底辺×高さ<br>
+      台形：(上底+下底)×高さ÷2<br>
+      ひし形：対角線×対角線÷2
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-1">問1 基本</span></div>
+      <div class="prob-q">次の図形の面積を求めなさい。<br>
+        (1) 底辺8cm、高さ6cmの三角形<br>
+        (2) 上底4cm、下底10cm、高さ5cmの台形
+      </div>
+      <button class="ans-btn" onclick="tog('a12-1')">答えを見る</button>
+      <div class="ans-box" id="a12-1">
+        <div class="ans-main">(1) 24cm²　(2) 35cm²</div>
+        <div class="step"><span>判断(1)</span>三角形なので「底辺×高さ÷2」。8×6÷2=<strong>24</strong></div>
+        <div class="step"><span>判断(2)</span>台形なので「上底+下底」を先に足す。(4+10)×5÷2=<strong>35</strong></div>
+        <div class="ans-why">面積公式は「丸暗記」ではなく「図形の成り立ちから理解する」と絶対忘れない。三角形は「同じ形を2つ合わせると平行四辺形になる = 半分になる」から÷2。台形は「(上底+下底)が合わさった長さ × 高さ ÷ 2」。公式の理由が分かれば、テスト中に頭が真っ白になっても自分で導ける！</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-2">問2 標準（複合図形）</span></div>
+      <div class="prob-q">たて8cm、横12cm の長方形の中に、底辺12cm、高さ6cm の三角形が描かれている。<br>
+        三角形以外の部分（2つの直角三角形）の面積の合計を求めなさい。
+      </div>
+      <button class="ans-btn" onclick="tog('a12-2')">答えを見る</button>
+      <div class="ans-box" id="a12-2">
+        <div class="ans-main">60cm²</div>
+        <div class="step"><span>判断</span>三角形以外の部分を直接求めにくいので、全体から三角形を引く。</div>
+        <div class="step"><span>長方形</span>8×12=96</div>
+        <div class="step"><span>三角形</span>12×6÷2=36</div>
+        <div class="step"><span>残り</span>96−36=<strong>60</strong></div>
+        <div class="ans-why">複合図形で差がつくポイントは「直接求めにくい形を、全体から引いて求める」発想！今回テスト3(4)の「半円−三角形」もこの考え方。「大きい図形から中の図形を引く」と方針を書いてから計算しよう。</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-2">問3 標準（体積への橋渡し）</span></div>
+      <div class="prob-q">四角柱の底面が底辺9cm・高さ4cmの直角三角形で、四角柱の高さが6cm。<br>
+        体積を求めなさい。（今回テスト3(3)の類題　※体積は単元14でも詳しく扱う）
+      </div>
+      <button class="ans-btn" onclick="tog('a12-3')">答えを見る</button>
+      <div class="ans-box" id="a12-3">
+        <div class="ans-main">108cm³</div>
+        <div class="step"><span>判断</span>柱の体積は、底面積×高さ。まず底面の三角形を求める。</div>
+        <div class="step"><span>底面積</span>9×4÷2=18</div>
+        <div class="step"><span>体積</span>18×6=<strong>108</strong></div>
+        <div class="ans-why">柱の体積問題は「底面積 × 高さ」という1本のルールがすべて。まず底面の形を確認 → 底面積を計算 → 高さをかける。底面が三角形・四角形・円・台形でも、この流れは変わらない。</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-3">問4 思考力</span></div>
+      <div class="prob-q">底辺10cm、高さ5cm の直角三角形が、半径5cm の半円の直径を底辺として内接している。<br>
+        影の部分（半円 − 三角形）の面積を求めなさい。円周率3.14（今回テスト3(4)のやり直し）
+      </div>
+      <button class="ans-btn" onclick="tog('a12-4')">答えを見る</button>
+      <div class="ans-box" id="a12-4">
+        <div class="ans-main">14.25cm²</div>
+        <div class="step"><span>判断</span>影の部分は「半円全体 − 三角形」。まず半円と三角形を別々に出す。</div>
+        <div class="step"><span>半円</span>5²×3.14÷2=25×3.14÷2=39.25</div>
+        <div class="step"><span>三角形</span>10×5÷2=25（底辺=直径10、高さ=半径5）</div>
+        <div class="step"><span>影</span>39.25−25=<strong>14.25</strong></div>
+        <div class="ans-why">今回テスト3(4)のやり直し！「半円−三角形」が正解の方針。「何か複雑な公式があるのでは？」と思いたくなるが、シンプルに「大きい図形（半円）−中にある図形（三角形）」で解ける。半径5cm（直径=底辺10cmの半分）を正確に使うこと。直径を半径と間違えると面積が4倍になってしまう！</div>
+      </div>
+    </div>
+    <div class="self-check">この単元の達成度：
+      <label><input type="radio" name="sc12" value="ok"> できた</label>
+      <label><input type="radio" name="sc12" value="so"> もう少し</label>
+      <label><input type="radio" name="sc12" value="ng"> 難しかった</label>
+    </div>
+  </div>
+</div>
+
+<!-- ===== U13 円の面積・円周 ===== -->
+<div class="unit-banner">
+  <span class="unit-num">単元 13</span>
+  <span class="unit-name">円の面積・円周</span>
+  <span class="unit-time">目安 15〜20分</span>
+</div>
+<div class="sec th-teal" id="u13">
+  <div class="sec-hd">
+    <h2>13. 円の面積・円周</h2>
+    <span class="badge-grade">小5</span>
+  </div>
+  <div class="sec-body">
+    <div class="bx bx-rule">
+      円周 = 直径 × 3.14<br>
+      円の面積 = 半径 × 半径 × 3.14<br>
+      半円の面積 = 半径 × 半径 × 3.14 ÷ 2
+    </div>
+    <div class="bx bx-warn">
+      「直径10cm の半円」の面積：半径=5 → 5²×3.14÷2=39.25（直径を半径と間違えない！）
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-1">問1 基本</span></div>
+      <div class="prob-q">半径6cmの円の面積と円周を求めなさい。（円周率=3.14）</div>
+      <button class="ans-btn" onclick="tog('a13-1')">答えを見る</button>
+      <div class="ans-box" id="a13-1">
+        <div class="ans-main">面積 113.04cm²　円周 37.68cm</div>
+        <div class="step"><span>判断</span>面積は「半径×半径×円周率」。円周は「直径×円周率」。どちらも半径と直径を混ぜない！</div>
+        <div class="step"><span>面積</span>半径6cm → 6 × 6 × 3.14 = <strong>113.04cm²</strong></div>
+        <div class="step"><span>円周</span>直径 = 6×2 = 12cm → 12 × 3.14 = <strong>37.68cm</strong></div>
+        <div class="ans-why">面積は「半径×半径×円周率」なのに「直径×直径×円周率」で計算する間違いが多い！「面積=半径」「円周=直径」と覚えると混ざらない。半径6cmを直径12cmと間違えると面積が4倍になる。円問題は最初に「半径はいくつか」を確認してから計算に入ろう！</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-2">問2 標準</span></div>
+      <div class="prob-q">直径10cmの半円の弧の長さ（曲線部分のみ）と面積を求めなさい。（円周率=3.14）</div>
+      <button class="ans-btn" onclick="tog('a13-2')">答えを見る</button>
+      <div class="ans-box" id="a13-2">
+        <div class="ans-main">弧 15.7cm　面積 39.25cm²</div>
+        <div class="step"><span>弧</span>10×3.14÷2=<strong>15.7</strong></div>
+        <div class="step"><span>面積</span>5²×3.14÷2=<strong>39.25</strong></div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-2">問3 標準</span></div>
+      <div class="prob-q">半径6cmの円の中に、一辺6cmの正方形がある。<br>
+        円の内側で、正方形以外の部分の面積を求めなさい。（円周率=3.14）
+      </div>
+      <button class="ans-btn" onclick="tog('a13-3')">答えを見る</button>
+      <div class="ans-box" id="a13-3">
+        <div class="ans-main">77.04cm²</div>
+        <div class="step"><span>判断</span>求めたい部分は「円全体 − 正方形」。重なった部分を引く問題。</div>
+        <div class="step"><span>円</span>半径6cmなので、6²×3.14=36×3.14=113.04</div>
+        <div class="step"><span>正方形</span>一辺6cmなので、6×6=36</div>
+        <div class="step"><span>差</span>113.04−36=<strong>77.04</strong></div>
+        <div class="ans-why">「円の内側で正方形以外の部分」= 「円全体 − 正方形」。「引いて求める」方針は複合図形の王道！この問題では正方形の面積も円の面積もそれぞれ求められるので、重なっていない部分を引き算で出せる。</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-3">問4 思考力</span></div>
+      <div class="prob-q">半径8cmの円から、同じ中心をもつ半径4cmの円をくりぬきました。<br>
+        残ったドーナツ形の部分の面積を求めなさい。（円周率=3.14）</div>
+      <button class="ans-btn" onclick="tog('a13-4')">答えを見る</button>
+      <div class="ans-box" id="a13-4">
+        <div class="ans-main">150.72cm²</div>
+        <div class="step"><span>大きい円</span>8×8×3.14=<strong>200.96cm²</strong></div>
+        <div class="step"><span>小さい円</span>4×4×3.14=<strong>50.24cm²</strong></div>
+        <div class="step"><span>残り</span>200.96−50.24=<strong>150.72cm²</strong></div>
+        <div class="ans-why">ドーナツ形の面積は「大きい円 − 小さい円」。半径を2回かけること、最後に単位をcm²にすることを忘れない。複雑に見える図形でも、知っている図形に分けて引けば解ける。</div>
+      </div>
+    </div>
+    <div class="self-check">この単元の達成度：
+      <label><input type="radio" name="sc13" value="ok"> できた</label>
+      <label><input type="radio" name="sc13" value="so"> もう少し</label>
+      <label><input type="radio" name="sc13" value="ng"> 難しかった</label>
+    </div>
+  </div>
+</div>
+
+<!-- ===== U14 体積 ===== -->
+<div class="unit-banner">
+  <span class="unit-num">単元 14</span>
+  <span class="unit-name">体積（立体図形）</span>
+  <span class="unit-time">目安 15〜20分</span>
+</div>
+<div class="sec th-teal" id="u14">
+  <div class="sec-hd">
+    <h2>14. 体積（立体図形）</h2>
+    <span class="badge-grade">小5〜6</span>
+  </div>
+  <div class="sec-body">
+    <div class="bx bx-rule">
+      直方体・立方体・角柱・円柱の体積 = 底面積 × 高さ<br>
+      底面の形を先に確認して、底面積を出してから高さをかける。
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-1">問1 基本</span></div>
+      <div class="prob-q">底面が半径4cmの円、高さ10cmの円柱の体積を求めなさい。（円周率=3.14）</div>
+      <button class="ans-btn" onclick="tog('a14-1')">答えを見る</button>
+      <div class="ans-box" id="a14-1">
+        <div class="ans-main">502.4cm³</div>
+        <div class="step"><span>判断</span>円柱の体積は「底面の円の面積×高さ」。</div>
+        <div class="step"><span>底面積</span>半径4cmなので 4²×3.14=50.24</div>
+        <div class="step"><span>体積</span>50.24×10=<strong>502.4</strong></div>
+        <div class="ans-why">円柱の体積も「底面積 × 高さ」。底面の円の面積 = 半径×半径×3.14 が先。「半径4cm」を「直径4cm = 半径2cm」と勘違いすると底面積が4分の1になってしまう！円の問題は「まず半径を確認」が鉄則。半径か直径かを問題文で線を引いて確認する習慣をつけよう！</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-2">問2 標準</span></div>
+      <div class="prob-q">底面が一辺6cmの正方形、高さ9cmの四角柱の体積を求めなさい。</div>
+      <button class="ans-btn" onclick="tog('a14-2')">答えを見る</button>
+      <div class="ans-box" id="a14-2">
+        <div class="ans-main">324cm³</div>
+        <div class="step"><span>判断</span>四角柱なので「底面積×高さ」。</div>
+        <div class="step"><span>底面積</span>6×6=36</div>
+        <div class="step"><span>体積</span>36×9=<strong>324</strong></div>
+        <div class="ans-why">柱の体積は、底面を何枚も同じ高さだけ積み上げた量として考える。底面積を先に出して、その底面が9cm分積み上がるので9をかける。</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-2">問3 標準</span></div>
+      <div class="prob-q">水が 2L 入った容器の底面積が 400cm² のとき、水面の高さは何cmか。</div>
+      <button class="ans-btn" onclick="tog('a14-3')">答えを見る</button>
+      <div class="ans-box" id="a14-3">
+        <div class="ans-main">5cm</div>
+        <div class="step"><span>判断</span>容器の体積 = 底面積×高さ。高さを求めるので、体積÷底面積。</div>
+        <div class="step"><span>変換</span>2L=2000cm³</div>
+        <div class="step"><span>高さ</span>2000÷400=<strong>5cm</strong></div>
+        <div class="ans-why">「2L = 何cm³？」の変換で「2×100=200cm³」とやってしまう子がいる！1L=1000mL、1mL=1cm³ だから 1L=1000cm³。水の単位と体積単位の関係は理科でも頻出。今ここで「1L=1000cm³」を即答できるレベルにしておこう！</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-3">問4 思考力</span></div>
+      <div class="prob-q">半径6cm、高さ10cmの円柱から、同じ高さで半径3cmの円柱をくりぬきました。<br>
+        残った部分の体積を求めなさい。（円周率=3.14）
+      </div>
+      <button class="ans-btn" onclick="tog('a14-4')">答えを見る</button>
+      <div class="ans-box" id="a14-4">
+        <div class="ans-main">847.8cm³</div>
+        <div class="step"><span>大きい円柱</span>6×6×3.14×10=<strong>1130.4cm³</strong></div>
+        <div class="step"><span>くりぬく円柱</span>3×3×3.14×10=<strong>282.6cm³</strong></div>
+        <div class="step"><span>残り</span>1130.4−282.6=<strong>847.8cm³</strong></div>
+        <div class="ans-why">体積でも複合図形の考え方は同じ。大きい立体から、くりぬいた立体を引く。円柱はどちらも「底面の円の面積×高さ」で求める。</div>
+      </div>
+    </div>
+
+    <div class="bx bx-link">
+      小学校で固めたい体積の中心は「底面積×高さ」。底面が長方形でも三角形でも円でも、まず底面積を出してから高さをかける。この見方ができると、中学で新しい立体が出てきても「まず底面を見る」という入口で迷わない。
+    </div>
+    <div class="self-check">この単元の達成度：
+      <label><input type="radio" name="sc14" value="ok"> できた</label>
+      <label><input type="radio" name="sc14" value="so"> もう少し</label>
+      <label><input type="radio" name="sc14" value="ng"> 難しかった</label>
+    </div>
+  </div>
+</div>
+
+<!-- ===== U15 比例・反比例 ===== -->
+<div class="unit-banner">
+  <span class="unit-num">単元 15</span>
+  <span class="unit-name">比例・反比例</span>
+  <span class="unit-time">目安 20〜25分</span>
+</div>
+<div class="sec th-prp" id="u15">
+  <div class="sec-hd">
+    <h2>15. 比例・反比例</h2>
+    <span class="badge-grade">小6</span>
+  </div>
+  <div class="sec-body">
+    <div class="bx bx-motiv">
+      中学1年生の後半で「比例y=ax・反比例y=a/x」のグラフを習う。「グラフが意味不明だ」と感じる子の多くは、表から関係を読み取る感覚がない。今ここで「xが2倍になったらyも2倍→比例」「xが2倍になったらyが半分→反比例」という体感を作っておくと、中学でグラフが出たときに迷わない。
+    </div>
+    <div class="bx bx-rule">
+      <strong>比例</strong>：一方が2倍・3倍になると、もう一方も2倍・3倍になる<br>
+      <strong>反比例</strong>：一方が2倍・3倍になると、もう一方は1/2倍・1/3倍になる<br>
+      表では、比例は「y÷x が一定」、反比例は「x×y が一定」で確認できる。
+    </div>
+    <div class="bx bx-link">
+      中学でも比例・反比例は続くが、最初に必要なのは表から関係を読み取る力。式を覚える前に、「何倍になっているか」「積が一定か」を確認しよう。
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-1">問1 基本</span></div>
+      <div class="prob-q">yはxに比例し、x=3のときy=12です。<br>
+        (1) xが1のときのyの値を求めなさい。（比例のきまりとなる数）<br>
+        (2) x=7のときyを求めなさい。
+      </div>
+      <button class="ans-btn" onclick="tog('a15-1')">答えを見る</button>
+      <div class="ans-box" id="a15-1">
+        <div class="ans-main">(1) 4　(2) 28</div>
+        <div class="step"><span>判断</span>比例なので「y÷x」はいつも同じ。12÷3=<strong>4</strong>。</div>
+        <div class="step"><span>きまりの数</span>xが1のときyは4。つまり y は x の4倍。（中学ではこの数を「比例定数」と呼ぶが、まず「xが1のときy=いくつか」と考えれば十分！）</div>
+        <div class="step"><span>計算</span>x=7 のとき y=7×4=<strong>28</strong></div>
+        <div class="ans-why">比例では「片方が1のとき、もう片方はいくつか」を見つけると計算しやすい。今回は x が1なら y は4。あとは x の値に4をかけるだけ。この「1のときの値」が比例のきまりとなる数で、中学ではこれを「比例定数」と呼ぶようになる。今ここで考え方を押さえておけば中学でも迷わない！</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-1">問2 基本</span></div>
+      <div class="prob-q">y は x に反比例し、x=2 のとき y=9 です。<br>
+        x=6 のとき y を求めなさい。
+      </div>
+      <button class="ans-btn" onclick="tog('a15-2')">答えを見る</button>
+      <div class="ans-box" id="a15-2">
+        <div class="ans-main">3</div>
+        <div class="step"><span>判断</span>反比例では x×y が一定。</div>
+        <div class="step"><span>一定値</span>x=2, y=9 なので 2×9=<strong>18</strong></div>
+        <div class="step"><span>計算</span>x=6 のとき、6×y=18 なので y=18÷6=<strong>3</strong></div>
+        <div class="ans-why">反比例は「xが2倍→yは1/2に、xが3倍→yは1/3に」という関係。必ず x×y が一定（今回は18）になる。「xが増えたらyも増える」と思い込むと比例と混同するので、積が一定かを確認するクセをつけよう。</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-2">問3 標準</span></div>
+      <div class="prob-q">タンクに水を入れます。<br>
+        毎分 6L 入れると 20分でいっぱいになります。<br>
+        毎分 8L で入れると何分でいっぱいになりますか。
+      </div>
+      <button class="ans-btn" onclick="tog('a15-3')">答えを見る</button>
+      <div class="ans-box" id="a15-3">
+        <div class="ans-main">15分</div>
+        <div class="step"><span>判断</span>タンクの水の総量は変わらない。毎分量×時間が一定。</div>
+        <div class="step"><span>総量</span>6×20=120L（一定）</div>
+        <div class="step"><span>時間</span>120÷8=<strong>15分</strong></div>
+        <div class="ans-why">「速く入れると時間が短い、ゆっくり入れると時間が長い」= 毎分量と時間が反比例！積 = タンクの容量（一定）。反比例の実例として最もイメージしやすい問題の1つ。「文章を読んで比例か反比例かを判断する」練習として最高。中1でも全く同じ問題が出てくる！</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-3">問4 思考力</span></div>
+      <div class="prob-q">右の表を見て答えなさい。<br>
+        <table class="ex" style="max-width:320px">
+          <tr><th>x</th><td>1</td><td>2</td><td>3</td><td>4</td><td>6</td></tr>
+          <tr><th>y</th><td>24</td><td>12</td><td>8</td><td>6</td><td>4</td></tr>
+        </table>
+        (1) 比例ですか、反比例ですか。<br>
+        (2) x=8 のとき y はいくつですか。
+      </div>
+      <button class="ans-btn" onclick="tog('a15-4')">答えを見る</button>
+      <div class="ans-box" id="a15-4">
+        <div class="ans-main">(1) 反比例　(2) 3</div>
+        <div class="step"><span>確認</span>1×24=24、2×12=24、3×8=24、4×6=24、6×4=24。</div>
+        <div class="step"><span>判断</span>x×y がいつも24なので反比例。</div>
+        <div class="step"><span>x=8</span>8×y=24 になるので、y=24÷8=<strong>3</strong></div>
+        <div class="ans-why">表を見たら、まず「y÷x が一定か」「x×y が一定か」を試す。今回は積がいつも24なので反比例。式を先に考えるより、表の数字で確かめる方が安全。</div>
+      </div>
+    </div>
+
+    <div class="bx bx-link">
+      今ここで「y÷xが一定か・x×yが一定か」を表で判断できるようにしておくと、中1の比例・反比例の単元が飛躍的に楽になる！中学では表の次に「グラフ（y=axのような直線）」や「式（y=a/xのような双曲線）」へと発展する。でも出発点は全部「表から関係を読み取る力」。小学校段階で表を自在に扱えれば、中学の式やグラフは「表をただ別の形で表したもの」として自然に理解できる。まずは表の比例・反比例を確実にしよう！
+    </div>
+    <div class="self-check">この単元の達成度：
+      <label><input type="radio" name="sc15" value="ok"> できた</label>
+      <label><input type="radio" name="sc15" value="so"> もう少し</label>
+      <label><input type="radio" name="sc15" value="ng"> 難しかった</label>
+    </div>
+  </div>
+</div>
+
+<!-- ===== U16 整数の範囲・数直線 ===== -->
+<div class="unit-banner">
+  <span class="unit-num">単元 16</span>
+  <span class="unit-name">整数の範囲・数直線・0と端点 ⚡ 中学接続の急所</span>
+  <span class="unit-time">目安 15〜20分</span>
+</div>
+<div class="sec th-red" id="u16">
+  <div class="sec-hd">
+    <h2>16. 整数の範囲・数直線・0と端点</h2>
+    <span class="badge-grade">小5-6→中1</span>
+    <span class="badge-weak">⚡ 中学接続の急所</span>
+  </div>
+  <div class="sec-body">
+    <div class="bx bx-def">
+      <strong>整数</strong>（小数や分数を除いた、ふつうの数）：…−3, −2, −1, 0, 1, 2, 3… のような数。<br>
+      <strong>0も整数</strong>。小数・分数は整数ではない。<br>
+      <strong>負の整数</strong>：−1, −2, −3, … （プラスがついていない整数）
+    </div>
+    <div class="bx bx-rule">
+      <strong>範囲問題の読み方</strong><br>
+      ・「以上」「以下」：その端の数を<strong>含む</strong><br>
+      ・「より大きい」「未満」：その端の数を<strong>含まない</strong><br>
+      ・数直線では、含む端は黒丸、含まない端は白丸で考える。
+    </div>
+    <div class="bx bx-warn">
+      「0を数え忘れる」「未満なのに端を入れる」「整数なのに小数まで考える」の3つが典型ミス。<br>
+      範囲を扱う問題でそのまま失点になる。
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-1">問1 基本</span></div>
+      <div class="prob-q">−2以上4未満の整数をすべて書きなさい。</div>
+      <button class="ans-btn" onclick="tog('a16-1')">答えを見る</button>
+      <div class="ans-box" id="a16-1">
+        <div class="ans-main">−2, −1, 0, 1, 2, 3</div>
+        <div class="step"><span>判断</span>−2以上なので −2 は含む。4未満なので 4 は含まない。</div>
+        <div class="step"><span>列挙</span>−2 から 4 の手前まで整数を並べる → −2, −1, 0, 1, 2, 3</div>
+        <div class="ans-why">「整数（小数や分数を除いた、ふつうの数）の列挙」で最も多いミスは「0を入れ忘れる」こと！負の数から正の数へまたぐ問題では、0が必ず候補に入る。さらに「以上・以下はその端を含む」「より大きい・未満はその端を含まない」を問題ごとに必ず確認しよう。</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-1">問2 基本</span></div>
+      <div class="prob-q">0以上5以下の整数は何個ありますか。</div>
+      <button class="ans-btn" onclick="tog('a16-2')">答えを見る</button>
+      <div class="ans-box" id="a16-2">
+        <div class="ans-main">6個</div>
+        <div class="step"><span>列挙</span>0, 1, 2, 3, 4, 5</div>
+        <div class="step"><span>個数</span>端の0と5をどちらも含むので <strong>6個</strong></div>
+        <div class="ans-why">「0から5は5個」→ 不正解！5−0=5 とすると0が漏れる。整数の個数は「最大 − 最小 + 1」で求める → 5−0+1=6個。この +1 を忘れるのが典型ミス。「両端を含む個数は差に1を足す」という感覚は、中学の数列・場合の数でも繰り返し使う！</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-2">問3 標準</span></div>
+      <div class="prob-q">−3より大きく、2以下の整数をすべて書きなさい。</div>
+      <button class="ans-btn" onclick="tog('a16-3')">答えを見る</button>
+      <div class="ans-box" id="a16-3">
+        <div class="ans-main">−2, −1, 0, 1, 2</div>
+        <div class="step"><span>左端</span>−3より大きいので、−3は入らない。次の整数は −2。</div>
+        <div class="step"><span>右端</span>2以下なので、2は入る。</div>
+        <div class="step"><span>列挙</span>−2 から 2 まで → <strong>−2, −1, 0, 1, 2</strong></div>
+        <div class="ans-why">「より大きい」は端を入れない、「以下」は端を入れる。だから −3 は入らず、2 は入る。ことばを記号に直す前に、まず端点を入れるか入れないかを声に出して確認しよう。</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-3">問4 思考力</span></div>
+      <div class="prob-q">1以上30以下の整数のうち、3の倍数または5の倍数は何個ありますか。</div>
+      <button class="ans-btn" onclick="tog('a16-4')">答えを見る</button>
+      <div class="ans-box" id="a16-4">
+        <div class="ans-main">14個</div>
+        <div class="step"><span>3の倍数</span>3,6,9,12,15,18,21,24,27,30 → 10個</div>
+        <div class="step"><span>5の倍数</span>5,10,15,20,25,30 → 6個</div>
+        <div class="step"><span>重なり</span>15と30は両方で数えている。15の倍数は 15,30 → 2個</div>
+        <div class="step"><span>計算</span>10+6−2=<strong>14個</strong></div>
+        <div class="ans-why">「3の倍数10個 + 5の倍数6個 = 16個」としてしまうと、15と30を2回数えてしまう！重なっているものを1回分引くのがポイント。14個という答えは、一覧を書いてカウントすると確認できる。</div>
+      </div>
+    </div>
+
+    <div class="bx bx-link">
+      範囲問題では、端を含むかどうかと0を数えるかどうかで差がつく。中学では記号で書く場面が増えるが、今は「以上・以下・より大きい・未満」をことばで正確に読めることを優先しよう。
+    </div>
+    <div class="self-check">この単元の達成度：
+      <label><input type="radio" name="sc16" value="ok"> できた</label>
+      <label><input type="radio" name="sc16" value="so"> もう少し</label>
+      <label><input type="radio" name="sc16" value="ng"> 難しかった</label>
+    </div>
+  </div>
+</div>
+
+<!-- ===== U17 単位換算 ===== -->
+<div class="unit-banner">
+  <span class="unit-num">単元 17</span>
+  <span class="unit-name">単位換算（長さ・面積・体積・時間・速さ）</span>
+  <span class="unit-time">目安 20〜25分</span>
+</div>
+<div class="sec th-org" id="u17">
+  <div class="sec-hd">
+    <h2>17. 単位換算</h2>
+    <span class="badge-grade">小3-6</span>
+  </div>
+  <div class="sec-body">
+    <div class="bx bx-motiv">
+      単位換算は「計算ができるか」よりも「何を何に直すか」を読めるかが勝負。中学の数学・理科では、数字の計算が合っていても単位がずれると失点する。1kmは何m、1m²は何cm²、1Lは何mLという基準を今ここで固めると、文章題と理科計算の土台が強くなる。
+    </div>
+    <div class="bx bx-rule">
+      <strong>単位換算は「1つ上の単位が何個分か」を先に確認</strong><br>
+      <strong>長さ：</strong>1km=1000m、1m=100cm、1cm=10mm<br>
+      <strong>面積：</strong>1m²=10,000cm²、1km²=1,000,000m²、1a（アール）=100m²、1ha（ヘクタール）=10,000m²<br>
+      <strong>体積・容積：</strong>1m³=1,000,000cm³、1L=1000mL=1000cm³、1dL=100mL<br>
+      <strong>重さ：</strong>1t（トン）=1000kg、1kg=1000g、1g=1000mg<br>
+      <strong>時間：</strong>1時間=60分、1分=60秒
+    </div>
+    <div class="bx bx-warn">
+      長さは100倍でも、面積は100×100倍（=10,000倍）、体積は100×100×100倍（=1,000,000倍）。<br>
+      「m²をcm²に直すときに100倍だけにする」のが頻出ミス。<br>
+      重さは1000倍ずつ（t→kg→g→mg）という等間隔の構造を確認しよう。
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-1">問1 基本</span></div>
+      <div class="prob-q">次の単位を直しなさい。<br>
+        (1) 2.5m = □cm　(2) 0.08km = □m　(3) 3600m = □km
+      </div>
+      <button class="ans-btn" onclick="tog('a17-1')">答えを見る</button>
+      <div class="ans-box" id="a17-1">
+        <div class="ans-main">(1) 250cm　(2) 80m　(3) 3.6km</div>
+        <div class="step"><span>解説(1)</span>1m=100cm → 2.5×100=<strong>250cm</strong></div>
+        <div class="step"><span>解説(2)</span>1km=1000m → 0.08×1000=<strong>80m</strong></div>
+        <div class="step"><span>解説(3)</span>1000m=1km → 3600÷1000=<strong>3.6km</strong></div>
+        <div class="ans-why">単位換算の方向が逆になるミスが多い！「大きい単位 → 小さい単位」はかける（m→cm は ×100）。「小さい単位 → 大きい単位」は割る（m→km は ÷1000）。「大きくするからかける」「小さくするから割る」という言葉で覚えると混ざらない！</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-2">問2 標準</span></div>
+      <div class="prob-q">次の単位を直しなさい。<br>
+        (1) 3m² = □cm²　(2) 4500cm² = □m²
+      </div>
+      <button class="ans-btn" onclick="tog('a17-2')">答えを見る</button>
+      <div class="ans-box" id="a17-2">
+        <div class="ans-main">(1) 30,000cm²　(2) 0.45m²</div>
+        <div class="step"><span>確認</span>1m²=100cm×100cm=10,000cm²</div>
+        <div class="step"><span>解説(1)</span>3m² = 3×10,000 = <strong>30,000cm²</strong></div>
+        <div class="step"><span>解説(2)</span>4500cm² = 4500÷10,000 = <strong>0.45m²</strong></div>
+        <div class="ans-why">「3m² = 3×100 = 300cm²」は大間違い！面積は2次元（縦×横）なので、1m = 100cm なら 1m² = 100cm×100cm = 10,000cm²。長さの換算を面積にそのまま使ってしまうミスが非常に多い。「面積は換算倍率を2乗する」と覚えよう。体積は3乗（×1,000,000）になるのも同じ理屈！</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-2">問3 標準</span></div>
+      <div class="prob-q">次の単位を直しなさい。<br>
+        (1) 1.2L = □mL = □cm³　(2) 3500cm³ = □L
+      </div>
+      <button class="ans-btn" onclick="tog('a17-3')">答えを見る</button>
+      <div class="ans-box" id="a17-3">
+        <div class="ans-main">(1) 1200mL = 1200cm³　(2) 3.5L</div>
+        <div class="step"><span>確認</span>1L=1000mL、1mL=1cm³。だから 1L=1000cm³。</div>
+        <div class="step"><span>解説(1)</span>1.2×1000=<strong>1200</strong> → 1200mL、1200cm³</div>
+        <div class="step"><span>解説(2)</span>3500÷1000=<strong>3.5L</strong></div>
+        <div class="ans-why">「1L = 1000cm³」は理科の実験でも使う必須知識！水1mLが水1gという密度の概念（理科）にもつながる。L↔mL↔cm³の変換を即答レベルにしておくと、数学と理科の両方で点数が上がる。この覚え方：「mLとcm³は同じ単位」「1L=1000mL=1000cm³」。</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-3">問4 思考力</span></div>
+      <div class="prob-q">次の速さを直しなさい。<br>
+        (1) 時速18km = 分速□m　(2) 分速80m = 時速□km
+      </div>
+      <button class="ans-btn" onclick="tog('a17-4')">答えを見る</button>
+      <div class="ans-box" id="a17-4">
+        <div class="ans-main">(1) 分速300m　(2) 時速4.8km</div>
+        <div class="step"><span>解説(1)</span>時速18km = 1時間に18,000m。1時間=60分なので 18,000÷60=<strong>300m/分</strong></div>
+        <div class="step"><span>解説(2)</span>分速80m = 1分に80m。1時間は60分なので 80×60=4800m=<strong>4.8km</strong></div>
+        <div class="ans-why">速さの単位換算は「距離の単位」と「時間の単位」を両方変える！「時速18km→分速□m」は km→mに変換（×1000）して、時間→分に変換（÷60）。2つの変換を同時にやるのでミスしやすい。「18,000m ÷ 60分 = 300m/分」と順番に処理すれば確実。理科の速度計算でも同じ手順が必要！</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-1">問5 基本（重さの単位換算）</span></div>
+      <div class="prob-q">次の単位を直しなさい。<br>
+        (1) <strong>3.5kg = □g</strong>　(2) <strong>2500g = □kg</strong>　(3) <strong>1.2t = □kg</strong>　(4) <strong>750mg = □g</strong>
+      </div>
+      <button class="ans-btn" onclick="tog('a17-5')">答えを見る</button>
+      <div class="ans-box" id="a17-5">
+        <div class="ans-main">(1) 3500g　(2) 2.5kg　(3) 1200kg　(4) 0.75g</div>
+        <div class="step"><span>確認</span>重さは 1t=1000kg、1kg=1000g、1g=1000mg（どれも1000倍ずつ）</div>
+        <div class="step"><span>解説(1)</span>1kg=1000g なので 3.5×1000=<strong>3500g</strong></div>
+        <div class="step"><span>解説(2)</span>1000g=1kg なので 2500÷1000=<strong>2.5kg</strong></div>
+        <div class="step"><span>解説(3)</span>1t=1000kg なので 1.2×1000=<strong>1200kg</strong></div>
+        <div class="step"><span>解説(4)</span>1g=1000mg なので 750÷1000=<strong>0.75g</strong></div>
+        <div class="ans-why">重さの換算は「1000倍ずつ」という1本のルールで統一されている。長さ（10倍・100倍・1000倍）より覚えやすい！「kg → g は ×1000」「g → kg は ÷1000」という方向を混ぜないように。理科の質量の問題や、栄養表示のmg表記でも毎日使う換算。今ここで即答レベルにしよう！</div>
+      </div>
+    </div>
+
+    <div class="bx bx-link">
+      中学の数学・理科では単位換算が計算問題の前提条件として常に出てくる。たとえば「時速□kmで□m進む時間は？」という問題では km→mの変換なしに解けない。理科では「0.5kgは何g？」「750mgは何g？」が実験の計算で頻出。単位の換算を「毎回確かめながら」ではなく「瞬時に変換できる」レベルにしておくと、中学での計算ミスが激減する。長さ・面積・体積・重さ・速さ・時間の全換算を暗記レベルにしよう！
+    </div>
+    <div class="self-check">この単元の達成度：
+      <label><input type="radio" name="sc17" value="ok"> できた</label>
+      <label><input type="radio" name="sc17" value="so"> もう少し</label>
+      <label><input type="radio" name="sc17" value="ng"> 難しかった</label>
+    </div>
+  </div>
+</div>
+
+<!-- ===== U18 平均・資料 ===== -->
+<div class="unit-banner">
+  <span class="unit-num">単元 18</span>
+  <span class="unit-name">平均・中央値・最頻値・表グラフの読み取り</span>
+  <span class="unit-time">目安 20〜25分</span>
+</div>
+<div class="sec th-grn" id="u18">
+  <div class="sec-hd">
+    <h2>18. 平均・中央値・最頻値・表グラフの読み取り</h2>
+    <span class="badge-grade">小5-6</span>
+  </div>
+  <div class="sec-body">
+    <div class="bx bx-rule">
+      <strong>平均 = 合計 ÷ 個数</strong>（逆に、合計を出したいときは 平均 × 個数）<br>
+      <strong>中央値</strong>：データを小さい順に並べたとき、真ん中の値。偶数個なら真ん中2つの平均。<br>
+      <strong>最頻値</strong>：データの中で最も多く出てくる値。<br>
+      表やグラフは、まず「何を表すか」「単位は何か」「何を聞かれているか」を確認する。
+    </div>
+    <div class="bx bx-warn">
+      平均だけを見て「全員がその値」と考えない。平均は全体をならした値。<br>
+      中央値を求めるとき「並べ替え忘れ」が最多のミス。まず必ず小さい順に並べ直す！<br>
+      表の単位が「人」「円」「kg」などを見落とすと答えがずれる。
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-1">問1 基本</span></div>
+      <div class="prob-q">4回のテストの点数が 68点、72点、80点、60点でした。平均点を求めなさい。</div>
+      <button class="ans-btn" onclick="tog('a18-1')">答えを見る</button>
+      <div class="ans-box" id="a18-1">
+        <div class="ans-main">70点</div>
+        <div class="step"><span>合計</span>68+72+80+60=280</div>
+        <div class="step"><span>平均</span>280÷4=<strong>70点</strong></div>
+        <div class="ans-why">平均は「みんなに同じだけ配ったら1人分はいくつ？」という考え方。合計をまず正確に出して、人数（回数）で割る。「平均÷4でいい？」ではなく「合計÷個数」。計算順序を間違えないように！中学では平均から統計（データのまとめ方）へと発展する。合計の正確な計算力が土台になる。</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-2">問2 標準</span></div>
+      <div class="prob-q">5回のテストの平均を75点にしたい。4回分の点数が 70点、80点、76点、74点のとき、5回目は何点必要ですか。</div>
+      <button class="ans-btn" onclick="tog('a18-2')">答えを見る</button>
+      <div class="ans-box" id="a18-2">
+        <div class="ans-main">75点</div>
+        <div class="step"><span>目標合計</span>平均75点を5回で作る → 75×5=<strong>375点</strong></div>
+        <div class="step"><span>今の合計</span>70+80+76+74=<strong>300点</strong></div>
+        <div class="step"><span>不足</span>375−300=<strong>75点</strong></div>
+        <div class="ans-why">「平均が目標に達するには何点必要？」という逆算問題は差がつく！先に「目標合計=75×5=375点」を作ってから「今の合計を引く」という手順が鍵。平均を直接いじらず、合計に戻して考えると確実に解ける。</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-2">問3 標準</span></div>
+      <div class="prob-q">ある店の来客数は次の表の通りです。<br>
+        <table class="ex" style="max-width:420px">
+          <tr><th>曜日</th><td>月</td><td>火</td><td>水</td><td>木</td><td>金</td></tr>
+          <tr><th>人数</th><td>42</td><td>38</td><td>40</td><td>50</td><td>55</td></tr>
+        </table>
+        (1) 平均来客数　(2) 一番多い日と少ない日の差
+      </div>
+      <button class="ans-btn" onclick="tog('a18-3')">答えを見る</button>
+      <div class="ans-box" id="a18-3">
+        <div class="ans-main">(1) 45人　(2) 17人</div>
+        <div class="step"><span>平均</span>42+38+40+50+55=225。225÷5=<strong>45人</strong></div>
+        <div class="step"><span>差</span>一番多いのは55人、一番少ないのは38人。55−38=<strong>17人</strong></div>
+        <div class="ans-why">表問題で一番多いミスは「何を聞かれているかを見落とすこと」！平均・最大最小・差・合計のどれを求めるかを問題文で確認してから計算に入る。平均=45人と答えが出たら「これで終わり？」ではなく「(2)もあった！」と確認。最後に問題に全部答えたか見直すクセが大事！</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-3">問4 思考力</span></div>
+      <div class="prob-q">120人にアンケートをしたところ、72人が「はい」と答えました。「はい」と答えた人の割合を百分率で求めなさい。</div>
+      <button class="ans-btn" onclick="tog('a18-4')">答えを見る</button>
+      <div class="ans-box" id="a18-4">
+        <div class="ans-main">60%</div>
+        <div class="step"><span>割合</span>比べる量72 ÷ もとにする量120 = 0.6</div>
+        <div class="step"><span>百分率</span>0.6×100=<strong>60%</strong></div>
+        <div class="ans-why">「72人が答えた割合 = 72÷120」という計算で、「120÷72 じゃないの？」と逆に割ってしまう子が多い！割合は「部分÷全体」。「72人（部分）÷120人（全体）=0.6=60%」。数値の大小ではなく「どちらが全体でどちらが部分か」を先に確認してから計算しよう！</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-2">問5 標準（中央値・最頻値）</span></div>
+      <div class="prob-q">次の7つの数を見て答えなさい。<br>
+        <strong>12、8、15、8、20、8、14</strong><br>
+        (1) 平均を求めなさい。<br>
+        (2) 中央値を求めなさい。<br>
+        (3) 最頻値を求めなさい。
+      </div>
+      <button class="ans-btn" onclick="tog('a18-5')">答えを見る</button>
+      <div class="ans-box" id="a18-5">
+        <div class="ans-main">(1) 85÷7=約12.1　(2) 12　(3) 8</div>
+        <div class="step"><span>平均</span>合計：12+8+15+8+20+8+14=85。85÷7≒<strong>12.1</strong></div>
+        <div class="step"><span>中央値</span>小さい順に並べる：8, 8, 8, <strong>12</strong>, 14, 15, 20。7つなので真ん中は4番目 → <strong>12</strong></div>
+        <div class="step"><span>最頻値</span>一番多く出てくる数：8が3回 → <strong>8</strong></div>
+        <div class="ans-why">この3つは「データのまとめ方の3兄弟」！平均は合計÷個数。中央値は小さい順に並べたときの真ん中の値（偶数個なら真ん中2つの平均）。最頻値は一番多く出てくる値。今回のデータでは平均≒12.1、中央値=12、最頻値=8と全部違う。どれが「代表値」として適切かは状況によって変わる。中学の統計単元で必ず役に立つから、3つの定義と求め方を今ここで確実にしよう！</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-2">問6 標準（グラフの読み取り）</span></div>
+      <div class="prob-q">ある月の気温変化を折れ線グラフで表したところ、月曜から金曜の最高気温は次のようになりました。<br>
+        <table class="ex" style="max-width:440px">
+          <tr><th>曜日</th><td>月</td><td>火</td><td>水</td><td>木</td><td>金</td></tr>
+          <tr><th>最高気温(℃)</th><td>22</td><td>25</td><td>19</td><td>23</td><td>27</td></tr>
+        </table>
+        (1) 最も高い日と最も低い日の差は何℃ですか。<br>
+        (2) 月曜から水曜の平均気温を求めなさい。<br>
+        (3) 折れ線グラフで「上がっている」区間と「下がっている」区間をそれぞれ答えなさい。
+      </div>
+      <button class="ans-btn" onclick="tog('a18-6')">答えを見る</button>
+      <div class="ans-box" id="a18-6">
+        <div class="ans-main">(1) 8℃　(2) 22℃　(3) 上がっている：月→火、木→金　下がっている：火→水</div>
+        <div class="step"><span>解説(1)</span>最高は金曜27℃、最低は水曜19℃。差：27−19=<strong>8℃</strong></div>
+        <div class="step"><span>解説(2)</span>月〜水の合計：22+25+19=66。66÷3=<strong>22℃</strong></div>
+        <div class="step"><span>解説(3)</span>月→火：22→25（上がる）。火→水：25→19（下がる）。水→木：19→23（上がる）。木→金：23→27（上がる）。</div>
+        <div class="ans-why">折れ線グラフの「変化」を読むには「隣との比較」がポイント。棒グラフは「その時点の量の大きさ」を比べるのに向いていて、折れ線グラフは「時間の経過による変化」を読み取るのに向いている。「グラフの種類によって読み取れることが違う」という感覚を今から持っておくと、中学の統計や理科・社会のグラフ問題で迷わない！</div>
+      </div>
+    </div>
+
+    <div class="bx bx-link">
+      中学では「度数分布表・ヒストグラム・相対度数・中央値・最頻値」へと発展する。相対度数は「その区間の個数÷全体の個数」なので、今やっている割合の計算とまったく同じ。「平均・合計・差・割合を表から正確に読む」力が、中学の統計分野の土台になる。今ここで表・棒グラフ・折れ線グラフの読み取りと、平均・中央値・最頻値の3つを確実にしよう！
+    </div>
+    <div class="self-check">この単元の達成度：
+      <label><input type="radio" name="sc18" value="ok"> できた</label>
+      <label><input type="radio" name="sc18" value="so"> もう少し</label>
+      <label><input type="radio" name="sc18" value="ng"> 難しかった</label>
+    </div>
+  </div>
+</div>
+
+<!-- ===== U19 角度・図形の性質 ===== -->
+<div class="unit-banner">
+  <span class="unit-num">単元 19</span>
+  <span class="unit-name">角度・図形の性質</span>
+  <span class="unit-time">目安 15〜20分</span>
+</div>
+<div class="sec th-teal" id="u19">
+  <div class="sec-hd">
+    <h2>19. 角度・図形の性質</h2>
+    <span class="badge-grade">小4-6</span>
+  </div>
+  <div class="sec-body">
+    <div class="bx bx-rule">
+      <strong>角度の基本</strong><br>
+      直線は180°、1回転は360°、三角形の内角の和は180°、四角形の内角の和は360°。<br>
+      正多角形は、外角を 360°÷辺の数 で考えると速い。
+    </div>
+    <div class="bx bx-warn">
+      図形問題は、いきなり計算しない。<br>
+      「三角形か」「四角形か」「直線上の角か」「平行線か」を先に判断する。
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-1">問1 基本</span></div>
+      <div class="prob-q">三角形の2つの角が 50° と 65° です。残りの角を求めなさい。</div>
+      <button class="ans-btn" onclick="tog('a19-1')">答えを見る</button>
+      <div class="ans-box" id="a19-1">
+        <div class="ans-main">65°</div>
+        <div class="step"><span>判断</span>三角形の内角の和は180°。</div>
+        <div class="step"><span>計算</span>180−50−65=<strong>65°</strong></div>
+        <div class="ans-why">三角形の問題を見たら「内角の和=180°」を思い出す。2つの角が分かっているなら、180°から分かっている角を引けば残りの角が出る。</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-1">問2 基本</span></div>
+      <div class="prob-q">四角形の3つの角が 90°、80°、110° です。残りの角を求めなさい。</div>
+      <button class="ans-btn" onclick="tog('a19-2')">答えを見る</button>
+      <div class="ans-box" id="a19-2">
+        <div class="ans-main">80°</div>
+        <div class="step"><span>判断</span>四角形の内角の和は360°。</div>
+        <div class="step"><span>計算</span>360−90−80−110=<strong>80°</strong></div>
+        <div class="ans-why">四角形の内角の和が360°になる理由は「対角線で2つの三角形に分けると180°×2=360°」だから。公式だけでなく理由も覚えると、角度問題で迷いにくい。</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-2">問3 標準</span></div>
+      <div class="prob-q">正六角形の1つの内角を求めなさい。</div>
+      <button class="ans-btn" onclick="tog('a19-3')">答えを見る</button>
+      <div class="ans-box" id="a19-3">
+        <div class="ans-main">120°</div>
+        <div class="step"><span>外角</span>正六角形の外角は 360÷6=<strong>60°</strong></div>
+        <div class="step"><span>内角</span>内角と外角は一直線で180° → 180−60=<strong>120°</strong></div>
+        <div class="ans-why">「外角をぐるっと1周すると360°」という事実から、正六角形の外角は360÷6=60°。そして内角+外角=180°から内角=120°。この「外角の和=360°」は正多角形でも不規則な多角形でも成り立つ万能の性質。中学の多角形の角度問題でも使えるので、今ここで確実に覚えよう！</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-3">問4 思考力</span></div>
+      <div class="prob-q">2本の平行な直線に1本の直線が交わっています。ある角が70°のとき、その角と同じ向きにある対応する角と、となりの角を求めなさい。</div>
+      <button class="ans-btn" onclick="tog('a19-4')">答えを見る</button>
+      <div class="ans-box" id="a19-4">
+        <div class="ans-main">対応する角：70°　となりの角：110°</div>
+        <div class="step"><span>対応角</span>平行線では、同じ向きにある対応する角は等しい → <strong>70°</strong></div>
+        <div class="step"><span>となり</span>直線上のとなり合う角は合わせて180° → 180−70=<strong>110°</strong></div>
+        <div class="ans-why">平行線で同じ向きにある角は等しい。となり合って一直線になる角は合わせて180°。図に70°を書き込み、同じ向きの角ととなりの角を順番に探そう。</div>
+      </div>
+    </div>
+    <div class="bx bx-link">
+      今ここで三角形180°・四角形360°・直線180°・一回転360°を確実にしておくと、中1の「図形の性質」単元で必ず役に立つ！中学では「平行線の錯角・同位角は等しい」「二等辺三角形の底角は等しい」「多角形の内角の和」と発展していく。小学校で角度の「なぜ」を理解しておくと、中学の証明問題にも同じ考え方で踏み込める。分かっている角を図に全部書き込んで「足し引きして求める」習慣を今日からつけよう！
+    </div>
+    <div class="self-check">この単元の達成度：
+      <label><input type="radio" name="sc19" value="ok"> できた</label>
+      <label><input type="radio" name="sc19" value="so"> もう少し</label>
+      <label><input type="radio" name="sc19" value="ng"> 難しかった</label>
+    </div>
+  </div>
+</div>
+
+<!-- ===== U20 対称な図形 ===== -->
+<div class="unit-banner">
+  <span class="unit-num">単元 20</span>
+  <span class="unit-name">対称な図形（線対称・点対称）</span>
+  <span class="unit-time">目安 15〜20分</span>
+</div>
+<div class="sec th-blue" id="u20">
+  <div class="sec-hd">
+    <h2>20. 対称な図形（線対称・点対称）</h2>
+    <span class="badge-grade">小6</span>
+  </div>
+  <div class="sec-body">
+    <div class="bx bx-def">
+      <strong>線対称</strong>：1本の直線（対称軸）で折ると、ぴったり重なる図形<br>
+      &nbsp;&nbsp;→ 対称軸から同じ距離に対応する点がある<br><br>
+      <strong>点対称</strong>：1つの点（対称の中心）を中心に180°回転させると、ぴったり重なる図形<br>
+      &nbsp;&nbsp;→ 対称の中心から対応する点まで、同じ距離で反対側にある
+    </div>
+    <div class="bx bx-warn">
+      「左右対称だから線対称」と思い込む子が多い！ 実際は「折ったときに重なる」かどうかが基準。<br>
+      また「点対称かどうか」は180°回転で確認する。90°回転で重なる図形でも、180°で重ならなければ点対称ではない。
+    </div>
+    <div class="bx bx-rule">
+      <strong>代表的な図形の対称性まとめ</strong><br>
+      正三角形：線対称3本・点対称ではない<br>
+      正方形：線対称4本・点対称<br>
+      長方形：線対称2本・点対称<br>
+      ひし形：線対称2本・点対称<br>
+      平行四辺形：線対称なし・点対称<br>
+      正六角形：線対称6本・点対称<br>
+      円：線対称（無限）・点対称
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-1">問1 基本</span></div>
+      <div class="prob-q">次の図形は線対称ですか、点対称ですか、両方ですか。<br>
+        (1) 正方形　(2) 平行四辺形　(3) 正三角形　(4) 長方形
+      </div>
+      <button class="ans-btn" onclick="tog('a20-1')">答えを見る</button>
+      <div class="ans-box" id="a20-1">
+        <div class="ans-main">(1) 両方　(2) 点対称のみ　(3) 線対称のみ　(4) 両方</div>
+        <div class="step"><span>判断</span>線対称：対称軸で折って重なるか。点対称：中心点を軸に180°回転して重なるか。</div>
+        <div class="step"><span>解説(2)</span>平行四辺形は、縦や横で折ると重ならない（線対称なし）。でも中心点まわりに180°回すと重なる（点対称）。</div>
+        <div class="step"><span>解説(3)</span>正三角形は折ると重なる軸が3本ある（線対称）。でも120°回転で重なるだけで、180°では重ならない（点対称ではない）。</div>
+        <div class="ans-why">「正三角形は左右対称だから点対称もありそう」という直感がある。でも180°回すと頂点の向きが逆になって重ならない！点対称は「180°で重なるか」が基準。120°・90°・60°では点対称と言わない。</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-1">問2 基本</span></div>
+      <div class="prob-q">アルファベット「A B C D E H I M O S X」の中から、<br>
+        (1) 線対称なもの　(2) 点対称なもの　をすべて選びなさい。
+      </div>
+      <button class="ans-btn" onclick="tog('a20-2')">答えを見る</button>
+      <div class="ans-box" id="a20-2">
+        <div class="ans-main">(1) A B C D E H I M O X　(2) H I O S X</div>
+        <div class="step"><span>線対称</span>折って重なるものを探す。Aは縦軸、B・C・D・Eは横軸、H・I・O・Xは縦や横で重なる。Mは縦軸で重なる。</div>
+        <div class="step"><span>点対称</span>180°回転して重なるものを探す。H・I・O・S・X は180°回すと同じ形に見える。</div>
+        <div class="ans-why">文字の形はフォントによって少し変わるので、ここでは教科書のブロック体の大文字として考える。「折って重なるか」「180°回して重なるか」を実際に頭の中で動かして判断しよう。</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-2">問3 標準</span></div>
+      <div class="prob-q">右のような方眼があります。横に引いた直線（対称軸）を折り目にすると、ある図形がぴったり重なります。<br>
+        対称軸は横のマス目の「上から4行目」を通る水平な直線です。<br>
+        点Cは対称軸より3マス上にあります。<br>
+        点Cに対応する点D（対称軸の反対側に折ったとき重なる点）は、対称軸から何マス下にありますか。また、左右（横）の位置は点Cと比べてどうですか。
+      </div>
+      <button class="ans-btn" onclick="tog('a20-3')">答えを見る</button>
+      <div class="ans-box" id="a20-3">
+        <div class="ans-main">対称軸から3マス下・左右の位置は点Cと同じ</div>
+        <div class="step"><span>判断</span>線対称の対応点は「対称軸から同じ距離だけ反対側」。</div>
+        <div class="step"><span>上下</span>Cが対称軸より3マス上 → Dは対称軸より3マス下。</div>
+        <div class="step"><span>左右</span>横向きの対称軸（水平な折り目）なので、左右の位置は変わらない。</div>
+        <div class="ans-why">線対称の折り目（対称軸）を実際に折って確認するのが一番確実！「折ったら重なる」ということは「対称軸から同じ距離だけ反対側」。横の折り目なら上下だけが逆転し、左右の位置は変わらない。縦の折り目なら左右が逆転し、上下は変わらない。方向を間違えないようにしよう！</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-3">問4 思考力</span></div>
+      <div class="prob-q">方眼紙の上に点Oがあります。ある図形を点O を中心に180°回転させると同じ形に重なります（点対称）。<br>
+        点Pは点Oから「左に2マス、上に2マス」の位置にあります。<br>
+        点Pに対応する点Q（180°回転したとき重なる点）は、点Oからどの方向に何マスの位置にありますか。
+      </div>
+      <button class="ans-btn" onclick="tog('a20-4')">答えを見る</button>
+      <div class="ans-box" id="a20-4">
+        <div class="ans-main">点Oから「右に2マス、下に2マス」の位置</div>
+        <div class="step"><span>判断</span>点対称の対応点は、中心点Oを挟んで「反対側・同じ距離」。</div>
+        <div class="step"><span>左右</span>Pが左に2マス → Qは右に2マス（反対向き）。</div>
+        <div class="step"><span>上下</span>Pが上に2マス → Qは下に2マス（反対向き）。</div>
+        <div class="ans-why">点対称の対応点は「Oから見たとき、反対方向の同じ距離」。左右・上下どちらも逆向きになる。方眼に実際に点を書いて「中心Oを通って反対側」を確認するのが最も安全。中学でも点対称・座標の問題が出てくるので、この感覚を今のうちに体に入れておこう！</div>
+      </div>
+    </div>
+
+    <div class="bx bx-link">
+      対称な図形は「折る」「180°回す」「同じ距離だけ反対側に移す」の3つで考える。図だけで判断せず、対応する点・辺・角がどこに移るかを確認しよう。
+    </div>
+    <div class="self-check">この単元の達成度：
+      <label><input type="radio" name="sc20" value="ok"> できた</label>
+      <label><input type="radio" name="sc20" value="so"> もう少し</label>
+      <label><input type="radio" name="sc20" value="ng"> 難しかった</label>
+    </div>
+  </div>
+</div>
+
+<!-- ===== U21 拡大・縮小・縮尺 ===== -->
+<div class="unit-banner">
+  <span class="unit-num">単元 21</span>
+  <span class="unit-name">図形の拡大・縮小・縮尺</span>
+  <span class="unit-time">目安 15〜20分</span>
+</div>
+<div class="sec th-teal" id="u21">
+  <div class="sec-hd">
+    <h2>21. 図形の拡大・縮小・縮尺</h2>
+    <span class="badge-grade">小6</span>
+  </div>
+  <div class="sec-body">
+    <div class="bx bx-def">
+      <strong>拡大図</strong>：すべての辺の長さを同じ倍率で大きくし、すべての角度を保ったままの図形<br>
+      <strong>縮小図</strong>：すべての辺の長さを同じ倍率で小さくした図形<br>
+      <strong>縮尺</strong>：地図や設計図で「実際の長さを何分の1で表したか」を示す比<br>
+      &nbsp;&nbsp;例：縮尺 1/25000 の地図で 3cm → 実際は 3×25000=75000cm=750m
+    </div>
+    <div class="bx bx-warn">
+      拡大・縮小で変わるもの：辺の長さ<br>
+      拡大・縮小で変わらないもの：角度・形<br>
+      面積は「倍率の2乗」になることに注意！2倍の拡大図の面積は4倍になる。
+    </div>
+    <div class="bx bx-rule">
+      <strong>対応する辺の比がすべて等しい = 拡大・縮小の関係</strong><br>
+      三角形ABCを同じ形のまま拡大して三角形DEFにし、AB:DE=2:3 なら<br>
+      BC:EF=2:3、CA:FD=2:3 もすべて成り立つ<br>
+      対応する角の大きさは変わらない。
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-1">問1 基本</span></div>
+      <div class="prob-q">縮尺 1/50000 の地図で 4cm の距離は、実際には何 km ですか。</div>
+      <button class="ans-btn" onclick="tog('a21-1')">答えを見る</button>
+      <div class="ans-box" id="a21-1">
+        <div class="ans-main">2km</div>
+        <div class="step"><span>判断</span>縮尺 1/50000 は「実際の1/50000が地図上の長さ」。逆に地図→実際は 50000倍する。</div>
+        <div class="step"><span>計算</span>4cm × 50000 = 200000cm = 2000m = <strong>2km</strong></div>
+        <div class="ans-why">縮尺問題で「どっちが実際でどっちが地図か」が混乱しやすい！縮尺 1/50000 = 地図の1cmが実際の50000cm（=500m）。「地図×50000=実際」で覚える。最後に cm→m→km の単位換算も忘れずに！理科の地層・地理の地図計算でも縮尺はそのまま使う。</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-1">問2 基本</span></div>
+      <div class="prob-q">実際の長さが 1.5km の道を縮尺 1/30000 の地図に表すと、何 cm になりますか。</div>
+      <button class="ans-btn" onclick="tog('a21-2')">答えを見る</button>
+      <div class="ans-box" id="a21-2">
+        <div class="ans-main">5cm</div>
+        <div class="step"><span>変換</span>1.5km = 1500m = 150000cm</div>
+        <div class="step"><span>計算</span>地図の長さ = 実際 ÷ 縮尺の分母 = 150000 ÷ 30000 = <strong>5cm</strong></div>
+        <div class="ans-why">「実際 → 地図」は ÷（縮尺の分母）。「地図 → 実際」は ×（縮尺の分母）。逆の計算になることを確認。実際1.5kmを先にcmに直してから÷30000、という2ステップを落ち着いてやれば確実！</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-2">問3 標準</span></div>
+      <div class="prob-q">三角形ABCを2倍に拡大した三角形DEFを作ります。<br>
+        AB=4cm、BC=5cm、CA=6cm のとき、DEFの辺の長さをすべて求めなさい。<br>
+        また、三角形ABCの面積が 9cm² なら、三角形DEFの面積は何cm² ですか。
+      </div>
+      <button class="ans-btn" onclick="tog('a21-3')">答えを見る</button>
+      <div class="ans-box" id="a21-3">
+        <div class="ans-main">DE=8cm、EF=10cm、FD=12cm　面積36cm²</div>
+        <div class="step"><span>辺</span>すべての辺を2倍にする。4×2=8、5×2=10、6×2=12</div>
+        <div class="step"><span>面積</span>2倍の拡大図の面積は 2²=4倍 → 9×4=<strong>36cm²</strong></div>
+        <div class="ans-why">「辺が2倍なら面積も2倍でしょ？」← これが大間違い！面積は縦×横なので、どちらも2倍になると 2×2=4倍。3倍拡大なら面積は9倍、4倍拡大なら16倍。辺の倍率と面積の倍率を混同しないようにしよう。</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-3">問4 思考力</span></div>
+      <div class="prob-q">縮尺 1/25000 の地図上で、公園の面積が 8cm² でした。実際の公園の面積は何 m² ですか。</div>
+      <button class="ans-btn" onclick="tog('a21-4')">答えを見る</button>
+      <div class="ans-box" id="a21-4">
+        <div class="ans-main">500000m²（= 0.5km²）</div>
+        <div class="step"><span>長さの倍率</span>実際は地図の 25000倍</div>
+        <div class="step"><span>面積の倍率</span>面積は倍率の2乗 → 25000² = 625000000倍</div>
+        <div class="step"><span>実際の面積（cm²）</span>8 × 625000000 = 5000000000cm²</div>
+        <div class="step"><span>m²に変換</span>1m² = 10000cm² → 5000000000 ÷ 10000 = <strong>500000m²</strong></div>
+        <div class="ans-why">面積の縮尺計算は「長さの縮尺の2乗」を使う。25000倍の地図なら面積は25000²=6.25億倍！この巨大な数に驚かないこと。途中でm²変換するか最後にするかを決めて、落ち着いて計算する。理科の生態系・地理の土地面積計算でも同じ考えが出てくる。</div>
+      </div>
+    </div>
+
+    <div class="bx bx-link">
+      拡大・縮小・縮尺は「長さの倍率」と「面積の倍率」を分けるのが重要。地図では長さを実際の長さに直してから、必要なら面積へ進む。単位換算も最後まで忘れないようにしよう。
+    </div>
+    <div class="self-check">この単元の達成度：
+      <label><input type="radio" name="sc21" value="ok"> できた</label>
+      <label><input type="radio" name="sc21" value="so"> もう少し</label>
+      <label><input type="radio" name="sc21" value="ng"> 難しかった</label>
+    </div>
+  </div>
+</div>
+
+<!-- ===== U22 文字と式 ===== -->
+<div class="unit-banner">
+  <span class="unit-num">単元 22</span>
+  <span class="unit-name">文字と式（□・x を使った式）⚡ 中学数学の出発点</span>
+  <span class="unit-time">目安 20〜25分</span>
+</div>
+<div class="sec th-red" id="u22">
+  <div class="sec-hd">
+    <h2>22. 文字と式（□・x を使った式）</h2>
+    <span class="badge-grade">小6→中1</span>
+    <span class="badge-weak">⚡ 中学数学の出発点</span>
+  </div>
+  <div class="sec-body">
+    <div class="bx bx-motiv">
+      中学1年生になると、1学期の最初に「文字を使った式」が始まる。そこで「文字ってなんだ？」と止まってしまう子が多い。でも実は、この単元でやる「□を使った式の逆算」が、中学の文字式の土台そのもの。□がxに変わるだけで、考え方は全く同じ。今日ここで「□で考える→xで考える」の橋を渡っておこう。
+    </div>
+    <div class="bx bx-def">
+      <strong>□や△を使った式</strong>：わからない数を□や△で表して、関係を式に書くこと<br>
+      例：「ある数に3をかけて4を足すと19になる」→ □×3＋4＝19<br><br>
+      <strong>中学ではこの□をxやaという文字に変える</strong>：x×3＋4＝19 → 3x＋4＝19<br>
+      やっていることは小学校と全く同じ。文字が□からxに変わるだけ！
+    </div>
+    <div class="bx bx-warn">
+      「文字が出てきた瞬間に難しく感じる」のが中学数学で最初につまずく理由。<br>
+      でも「□に何を入れると式が成り立つか」という作業は小学校算数でずっとやってきた！<br>
+      今日ここで「□とxは同じもの」という感覚を体に入れておこう。
+    </div>
+    <div class="bx bx-rule">
+      <strong>式を立てる手順</strong><br>
+      ① 求めたい量を「□」とおく<br>
+      ② 問題文の「〜した」「〜になる」を式で表す<br>
+      ③ 式から□を逆算で求める
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-1">問1 基本</span></div>
+      <div class="prob-q">次の□に当てはまる数を求めなさい。<br>
+        (1) □×4＝24<br>
+        (2) □÷3＋5＝11<br>
+        (3) (□＋7)×2＝30
+      </div>
+      <button class="ans-btn" onclick="tog('a22-1')">答えを見る</button>
+      <div class="ans-box" id="a22-1">
+        <div class="ans-main">(1) 6　(2) 18　(3) 8</div>
+        <div class="step"><span>判断</span>「□×4=24」は「□に何をかけると24になるか」。逆算で□=24÷4=6。</div>
+        <div class="step"><span>解説(2)</span>□÷3＋5=11 → □÷3=6（5を引く） → □=18（3をかける）</div>
+        <div class="step"><span>解説(3)</span>(□＋7)×2=30 → □＋7=15（2で割る） → □=8（7を引く）</div>
+        <div class="ans-why">逆算は「最後にした計算から戻す」！(3)なら「最後に×2したから÷2で戻す → 次に+7したから-7で戻す」という順番。小学校ではこの順番を□の問題でしっかり練習しておけばよい。</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-1">問2 基本</span></div>
+      <div class="prob-q">次の文章を□を使った式で表しなさい。また□を求めなさい。<br>
+        (1) ある数を2倍して7を引くと、13になった。<br>
+        (2) 1個□円のりんごを5個買って、500円出したらおつりが80円だった。
+      </div>
+      <button class="ans-btn" onclick="tog('a22-2')">答えを見る</button>
+      <div class="ans-box" id="a22-2">
+        <div class="ans-main">(1) □×2－7＝13、□＝10　(2) □×5＝420、□＝84</div>
+        <div class="step"><span>式(1)</span>「2倍して」→ □×2。「7を引くと」→ □×2−7。「13になった」→ ＝13</div>
+        <div class="step"><span>逆算(1)</span>□×2=20 → □=<strong>10</strong></div>
+        <div class="step"><span>式(2)</span>おつりが80円 → 払った金額は 500−80=420円。5個の代金が420円 → □×5=420</div>
+        <div class="step"><span>逆算(2)</span>□=420÷5=<strong>84円</strong></div>
+        <div class="ans-why">「式を立てる」のが苦手な子は、まず「何が□か」を決めて、日本語を式に直していく。「2倍して」→「×2」、「7を引くと」→「−7」、「〜になった」→「＝〜」。言葉を一つずつ記号に直すと、文章題が安定する。</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-2">問3 標準</span></div>
+      <div class="prob-q">花だん全体の面積を□ m² とする。<br>
+        全体の1/3にチューリップを植え、残りの3/4にパンジーを植えたら、<br>
+        何も植えない面積が4m² になった。□を求めなさい。<br>
+        （単元4で文字なしで解いた問題を、今度は□を使って解く）
+      </div>
+      <button class="ans-btn" onclick="tog('a22-3')">答えを見る</button>
+      <div class="ans-box" id="a22-3">
+        <div class="ans-main">□ ＝ 24m²</div>
+        <div class="step"><span>チューリップ</span>□×(1/3)</div>
+        <div class="step"><span>残り</span>□−□×(1/3)＝□×(2/3)</div>
+        <div class="step"><span>パンジー</span>□×(2/3)×(3/4)＝□×(1/2)</div>
+        <div class="step"><span>何も植えない</span>□×(2/3)−□×(1/2)＝□×(1/6)</div>
+        <div class="step"><span>逆算</span>□×(1/6)＝4 → □＝4×6＝<strong>24</strong></div>
+        <div class="ans-why">単元4で全体を□として考えた問題と同じ。わからない量に名前を付けると、長い文章でも関係を整理しやすくなる。□が何を表しているかを最初に書いておくのが大切。</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-2">問4 標準</span></div>
+      <div class="prob-q">連続する3つの整数（小数や分数を除いた、ふつうの数）の和が54です。3つの整数を求めなさい。</div>
+      <button class="ans-btn" onclick="tog('a22-4')">答えを見る</button>
+      <div class="ans-box" id="a22-4">
+        <div class="ans-main">17、18、19</div>
+        <div class="step"><span>式を立てる</span>3つの連続する整数は □、□＋1、□＋2 と表せる。</div>
+        <div class="step"><span>式</span>□＋(□＋1)＋(□＋2)＝54 → □×3＋3＝54</div>
+        <div class="step"><span>逆算</span>□×3＝51 → □＝<strong>17</strong>。3つは 17・18・19</div>
+        <div class="step"><span>検算</span>17＋18＋19＝54 ✓</div>
+        <div class="ans-why">連続する3つの整数は、最初の数を□とすれば □、□＋1、□＋2 と表せる。別の見方として、真ん中の数×3＝合計（17＋18＋19=18×3=54）でも解ける。複数の考え方を持つと検算もしやすい。</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-3">問5 思考力</span></div>
+      <div class="prob-q">大人1人と子ども2人の入場料の合計が2600円です。<br>
+        大人の入場料は子どもの入場料の3倍です。<br>
+        大人と子どもそれぞれの入場料を求めなさい。
+      </div>
+      <button class="ans-btn" onclick="tog('a22-5')">答えを見る</button>
+      <div class="ans-box" id="a22-5">
+        <div class="ans-main">大人1500円、子ども500円</div>
+        <div class="step"><span>□の設定</span>子どもの入場料を□円とおく。大人は3倍なので 3×□ 円。</div>
+        <div class="step"><span>式</span>3×□＋□×2＝2600 → □×5＝2600</div>
+        <div class="step"><span>逆算</span>□＝<strong>500円</strong>（子ども）、大人は 500×3＝<strong>1500円</strong></div>
+        <div class="step"><span>検算</span>1500＋500×2＝2600 ✓</div>
+        <div class="ans-why">「大人は子どもの3倍」という条件から、安い方の子ども料金を□にすると、大人料金を3×□と表せる。どちらを□にするかで式の見やすさが変わるので、関係が書きやすい方を□にしよう。</div>
+      </div>
+    </div>
+
+    <div class="bx bx-link">
+      □を使った式は、わからない量を整理するための道具。中学では□の代わりに文字を使うことが増えるが、考え方は「何を求めるかを決め、関係を式にし、逆算する」という流れのまま。まずは□で確実に解けるようにしよう。
+    </div>
+    <div class="self-check">この単元の達成度：
+      <label><input type="radio" name="sc22" value="ok"> できた</label>
+      <label><input type="radio" name="sc22" value="so"> もう少し</label>
+      <label><input type="radio" name="sc22" value="ng"> 難しかった</label>
+    </div>
+  </div>
+</div>
+
+<!-- ===== U23 場合の数 ===== -->
+<div class="unit-banner">
+  <span class="unit-num">単元 23</span>
+  <span class="unit-name">場合の数（もれなく数える）</span>
+  <span class="unit-time">目安 15〜20分</span>
+</div>
+<div class="sec th-org" id="u23">
+  <div class="sec-hd">
+    <h2>23. 場合の数（もれなく数える）</h2>
+    <span class="badge-grade">小6</span>
+  </div>
+  <div class="sec-body">
+    <div class="bx bx-rule">
+      場合の数は、<strong>もれなく・だぶりなく</strong>数えることが大事。<br>
+      樹形図、表、順番を決めた一覧を使うと、数え忘れや二重数えを防げる。
+    </div>
+    <div class="bx bx-warn">
+      「AさんとBさんを選ぶ」と「BさんとAさんを選ぶ」は、順番が関係ないなら同じ1通り。<br>
+      「1番目A、2番目B」と「1番目B、2番目A」は、順番が関係あるなら別の2通り。
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-1">問1 基本</span></div>
+      <div class="prob-q">赤・青・黄の3色のシャツと、白・黒の2色のズボンがあります。<br>
+        シャツとズボンの組み合わせは何通りありますか。</div>
+      <button class="ans-btn" onclick="tog('a23-1')">答えを見る</button>
+      <div class="ans-box" id="a23-1">
+        <div class="ans-main">6通り</div>
+        <div class="step"><span>考え方</span>シャツ1色につき、ズボンは白・黒の2通り。</div>
+        <div class="step"><span>計算</span>3色×2通り=<strong>6通り</strong></div>
+        <div class="ans-why">組み合わせを表で書くと、赤白・赤黒・青白・青黒・黄白・黄黒の6通り。まず片方を固定して、もう片方を順に合わせると数え漏れが減る。</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-2">問2 標準</span></div>
+      <div class="prob-q">1、2、3、4 の数字カードから違う2枚を選び、2けたの整数を作ります。<br>
+        作れる整数は何個ありますか。</div>
+      <button class="ans-btn" onclick="tog('a23-2')">答えを見る</button>
+      <div class="ans-box" id="a23-2">
+        <div class="ans-main">12個</div>
+        <div class="step"><span>十の位</span>1、2、3、4 の4通り。</div>
+        <div class="step"><span>一の位</span>十の位で使ったカードは使えないので、残り3通り。</div>
+        <div class="step"><span>計算</span>4×3=<strong>12個</strong></div>
+        <div class="ans-why">12と21は別の整数なので、順番が関係ある問題。十の位を先に決めると、残りの選び方が自然に3通りになる。</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-2">問3 標準</span></div>
+      <div class="prob-q">A、B、C、D、E の5人から、委員を2人選びます。<br>
+        選び方は何通りありますか。</div>
+      <button class="ans-btn" onclick="tog('a23-3')">答えを見る</button>
+      <div class="ans-box" id="a23-3">
+        <div class="ans-main">10通り</div>
+        <div class="step"><span>一覧</span>AB, AC, AD, AE, BC, BD, BE, CD, CE, DE</div>
+        <div class="step"><span>確認</span>ABとBAは同じ2人なので、1回だけ数える。</div>
+        <div class="ans-why">順番が関係ない選び方では、同じ組を2回数えないのが重要。先にアルファベット順で書く、というルールを決めて一覧にすると安全。</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-3">問4 思考力</span></div>
+      <div class="prob-q">A、B、C、D の4人でリレーの第1走者と第2走者を決めます。<br>
+        決め方は何通りありますか。</div>
+      <button class="ans-btn" onclick="tog('a23-4')">答えを見る</button>
+      <div class="ans-box" id="a23-4">
+        <div class="ans-main">12通り</div>
+        <div class="step"><span>第1走者</span>4人のうち誰でもよいので4通り。</div>
+        <div class="step"><span>第2走者</span>第1走者に選んだ人以外から選ぶので3通り。</div>
+        <div class="step"><span>計算</span>4×3=<strong>12通り</strong></div>
+        <div class="ans-why">リレーは順番が大事なので、A→B と B→A は別の決め方。委員を2人選ぶ問題とは違う。問題文に「順番があるか」を最初に確認しよう。</div>
+      </div>
+    </div>
+
+    <div class="bx bx-link">
+      今ここで「表や樹形図で順番通りに数える」感覚を鍛えておくと、中学で出る「起こりうる全パターンを比べる問題」が圧倒的に楽になる。まず全パターンを正確に数える力が土台になる。「もれなく・だぶりなく」数えることを今のうちに習慣にして、表や樹形図を使いこなせるようにしよう！順番が大事かどうかの判断も、中学の数える問題で欠かせない力だ。
+    </div>
+    <div class="self-check">この単元の達成度：
+      <label><input type="radio" name="sc23" value="ok"> できた</label>
+      <label><input type="radio" name="sc23" value="so"> もう少し</label>
+      <label><input type="radio" name="sc23" value="ng"> 難しかった</label>
+    </div>
+  </div>
+</div>
+
+<!-- ===== U24 整数・小数の四則計算 ===== -->
+<div class="unit-banner">
+  <span class="unit-num">単元 24</span>
+  <span class="unit-name">整数・小数の四則計算と筆算</span>
+  <span class="unit-time">目安 20〜25分</span>
+</div>
+<div class="sec th-blue" id="u24">
+  <div class="sec-hd">
+    <h2>24. 整数・小数の四則計算と筆算</h2>
+    <span class="badge-grade">小3-6</span>
+  </div>
+  <div class="sec-body">
+    <div class="bx bx-rule">
+      <strong>四則計算の土台</strong><br>
+      たし算・ひき算：位をそろえる。小数は小数点をたてにそろえる。<br>
+      かけ算：位ごとの部分積を足す。小数は最後に小数点の位置を戻す。<br>
+      わり算：商を立てる位をそろえる。小数のわり算は、わる数を整数にしてから計算する。
+    </div>
+    <div class="bx bx-warn">
+      中学に入って最初につまずく子の多くは、新しい内容そのものより、計算の土台で時間を失う。<br>
+      筆算を雑にしない、位をそろえる、途中式を消さない。この3つだけで失点は大きく減る。
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-1">問1 基本</span></div>
+      <div class="prob-q">次の計算をしなさい。<br>
+        (1) <strong>7086 + 4597</strong>　(2) <strong>12000 − 4875</strong><br>
+        (3) <strong>326 × 47</strong>　(4) <strong>936 ÷ 24</strong>
+      </div>
+      <button class="ans-btn" onclick="tog('a24-1')">答えを見る</button>
+      <div class="ans-box" id="a24-1">
+        <div class="ans-main">(1) 11683　(2) 7125　(3) 15322　(4) 39</div>
+        <div class="step"><span>たし算</span>一の位、十の位、百の位をそろえて足す。繰り上がりを書き落とさない。</div>
+        <div class="step"><span>ひき算</span>12000−4875 は、0が続くので上の位から借りる場所を丁寧に書く。</div>
+        <div class="step"><span>かけ算</span>326×47 = 326×40 + 326×7 = 13040 + 2282 = <strong>15322</strong></div>
+        <div class="step"><span>わり算</span>24×39=936 なので、936÷24=<strong>39</strong></div>
+        <div class="ans-why">整数の四則計算は全単元の土台。特にかけ算は「47を40と7に分ける」と筆算の意味が見える。答えだけでなく、どの位の計算をしているかを確認しよう。</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-1">問2 基本</span></div>
+      <div class="prob-q">次の小数計算をしなさい。<br>
+        (1) <strong>4.08 + 3.7</strong>　(2) <strong>10 − 2.65</strong><br>
+        (3) <strong>1.25 × 0.8</strong>　(4) <strong>6.72 ÷ 0.4</strong>
+      </div>
+      <button class="ans-btn" onclick="tog('a24-2')">答えを見る</button>
+      <div class="ans-box" id="a24-2">
+        <div class="ans-main">(1) 7.78　(2) 7.35　(3) 1　(4) 16.8</div>
+        <div class="step"><span>小数点</span>(1)(2)は小数点をそろえる。3.7は3.70、10は10.00として考える。</div>
+        <div class="step"><span>かけ算</span>1.25×0.8 は 125×8=1000。小数点は合計3けた分なので <strong>1.000=1</strong></div>
+        <div class="step"><span>わり算</span>6.72÷0.4 は、両方を10倍して 67.2÷4=<strong>16.8</strong></div>
+        <div class="ans-why">小数計算のミスは「小数点の位置」がほとんど。たし算・ひき算はそろえる、かけ算は最後に戻す、わり算はわる数を整数にする。計算前にどの型かを言ってから始めよう。</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-2">問3 標準</span></div>
+      <div class="prob-q">157個のボールを、1箱に24個ずつ入れます。<br>
+        (1) いっぱいになる箱は何箱ですか。<br>
+        (2) 余りは何個ですか。<br>
+        (3) すべて入れるには箱は全部で何箱必要ですか。
+      </div>
+      <button class="ans-btn" onclick="tog('a24-3')">答えを見る</button>
+      <div class="ans-box" id="a24-3">
+        <div class="ans-main">(1) 6箱　(2) 13個　(3) 7箱</div>
+        <div class="step"><span>わり算</span>157÷24 を考える。24×6=144、24×7=168 なので、商は6。</div>
+        <div class="step"><span>余り</span>157−144=<strong>13個</strong></div>
+        <div class="step"><span>必要な箱</span>余り13個も入れる箱が必要なので、6箱+1箱=<strong>7箱</strong></div>
+        <div class="ans-why">「いっぱいになる箱」と「全部入れるのに必要な箱」は答えが違う。文章題では、商だけで終わってよいのか、余りを入れるために1つ増やすのかを必ず確認する。</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-2">問4 標準</span></div>
+      <div class="prob-q">次の計算を、途中の考え方も確認して求めなさい。<br>
+        (1) <strong>4200 ÷ 35</strong>　(2) <strong>4.2 ÷ 0.35</strong>
+      </div>
+      <button class="ans-btn" onclick="tog('a24-4')">答えを見る</button>
+      <div class="ans-box" id="a24-4">
+        <div class="ans-main">(1) 120　(2) 12</div>
+        <div class="step"><span>解説(1)</span>35×12=420 なので、35×120=4200。よって <strong>120</strong></div>
+        <div class="step"><span>解説(2)</span>わる数0.35を整数にするため、両方を100倍する。4.2÷0.35 = 420÷35 = <strong>12</strong></div>
+        <div class="ans-why">小数のわり算では「両方を同じだけ動かす」ことが大事。0.35だけを35にして、4.2をそのままにすると別の問題になる。わる数とわられる数は必ずセットで動かそう。</div>
+      </div>
+    </div>
+
+    <div class="prob-set">
+      <div class="prob-label"><span class="plv plv-3">問5 思考力</span></div>
+      <div class="prob-q">398 × 51 の答えとして、20298 は正しそうですか。<br>
+        およその計算で確認してから、正確な計算をしなさい。</div>
+      <button class="ans-btn" onclick="tog('a24-5')">答えを見る</button>
+      <div class="ans-box" id="a24-5">
+        <div class="ans-main">正しそう。正確な答えは 20298</div>
+        <div class="step"><span>概算</span>398は約400、51は約50。400×50=<strong>20000</strong></div>
+        <div class="step"><span>判断</span>20298 は 20000 に近いので、大きく外れてはいない。</div>
+        <div class="step"><span>正確</span>398×51 = 398×50 + 398×1 = 19900 + 398 = <strong>20298</strong></div>
+        <div class="ans-why">計算後に概算で見直すと、けた違いのミスを見つけやすい。中学でも計算量は増えるが、最後に「この答えは大きすぎないか、小さすぎないか」と見る力が強い武器になる。</div>
+      </div>
+    </div>
+
+    <div class="bx bx-link">
+      四則計算は、すべての単元のエンジン。分数、割合、速さ、図形、比例、文字を使う問題まで、最後は必ず計算に戻る。ここを雑にしない子は、中学に入ってから新しい考え方を学ぶ余裕が残る。
+    </div>
+    <div class="self-check">この単元の達成度：
+      <label><input type="radio" name="sc24" value="ok"> できた</label>
+      <label><input type="radio" name="sc24" value="so"> もう少し</label>
+      <label><input type="radio" name="sc24" value="ng"> 難しかった</label>
+    </div>
+  </div>
+</div>
+
+<!-- フッター -->
+<div style="background:#edf2f7;color:#3b4a5c;border:1px solid #cbd8e6;padding:20px 24px;border-radius:8px;margin-top:20px;font-size:12px">
+  <strong style="color:#2f3b4a">小学算数 完全復習プリント｜まとめ</strong><br><br>
+  今回テストで失点した4単元（演算順序・概数・分数小数変換・割合「残りの」）を最優先。<br>
+  対称な図形・拡大縮小・文字と式・場合の数・整数小数の四則計算を追加し、小学校算数の土台を広く網羅した構成。<br>
+  解法は小学校算数の方法を中心にし、中学への接続は橋渡しメモとして整理。概数（切り上げ・切り捨て専用問題追加）・重さの単位換算・中央値・最頻値・グラフ読み取りを補強済み。<br><br>
+  全24単元・小問111問収録（2026-05-14 30軸監査＋最終表現調整版）<br>
+  作成日：2026-05-14　最終改訂：2026-05-14　対象：新中1生
+  <br><br>
+  <strong style="color:#2f3b4a">間違えた問題の解き直しスケジュール</strong><br>
+  間違えた問題に「✗」印をつけておこう。<br>
+  翌日 → 3日後 → 7日後 → 14日後 の順に同じ問題をもう一度解く。<br>
+  「解説を読んで理解した」だけでは定着しない。時間をおいて<strong>自力で解けるか</strong>を確認するのが本当の「できた」。<br>
+  自己評価欄で「もう少し」「難しかった」にチェックした単元は、翌日もう1周しよう。
+</div>
+
+</div><!-- /wrap -->
+
+<script>
+function tog(id){
+  var el=document.getElementById(id);
+  if(el.style.display==='block'){el.style.display='none'}else{el.style.display='block'}
+}
+</script>
+</body>
+</html>
